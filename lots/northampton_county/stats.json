@@ -1,0 +1,2947 @@
+{
+ "place": "northampton_county",
+ "lots": 37167,
+ "labels": {
+  "allowed_today": "an ADU of some type has a legal path today (by right, administrator or special exception)",
+  "paths": "per scenario: share with a legal path (by right, administrator or special exception) by ADU type, by right only, through the historic path, and where a detached unit fits",
+  "fit_N": "a detached unit of N sq ft fits the yard and today's size cap",
+  "median_largest_sqft": "median largest detached footprint where one fits, each lot held to 2,000 sq ft (lots.largest_report_ceiling_sqft): with no size cap binding the unit the largest is the whole open yard",
+  "largest_over_ceiling": "a detached unit fits today and the largest is over 2,000 sq ft (no size cap holds it, so the yard is the limit)",
+  "garage_candidate": "an accessory building of the garage size is on the lot",
+  "two_units": "two detached units fit today",
+  "top_limiting": "what stops the detached unit growing or fitting today"
+ },
+ "caveats": [
+  "Six towns on their own rule files. Zoning: Bethlehem city layer, Easton General Code 2022 map, LVPC regional layer for Bethlehem township, Lower Saucon, Wilson and Hanover. Bethlehem's Lehigh County part (about 5,400 houses) and its RR-F, RR-T and RT-SH overlay lots are not included. Forks (conditional use) is left out. Easton has no ADU text in its code. Hanover has none either and bars a use variance (185-52D(2)), so its lots read no path today. Bethlehem's path is a family-only 'Unit for Care of Relative' (detached only as a removable modular cottage, deed restriction, permit renewed each year).",
+  "Microsoft outlines, no heights; living area from the county assessor."
+ ],
+ "all": {
+  "lots": 37167,
+  "allowed_today": 0.606,
+  "fit_400": 0.264,
+  "fit_600": 0.222,
+  "fit_800": 0.185,
+  "fit_1000": 0.151,
+  "median_largest_sqft": 998.0,
+  "largest_over_ceiling": 0.001,
+  "garage_candidate": 0.187,
+  "two_units": 0.0,
+  "fit_600_state_reform": 0.528,
+  "top_limiting": {
+   "type_not_allowed": 0.426,
+   "not_allowed": 0.222,
+   "size_cap": 0.146,
+   "yard_space": 0.092,
+   "building_coverage": 0.085
+  },
+  "edge_confidence": {
+   "high": 0.768,
+   "low": 0.221,
+   "medium": 0.01
+  },
+  "steep_slope": 0.0,
+  "landslide": 0.0,
+  "steep_or_landslide": 0.0,
+  "alley_rear": 0.156,
+  "paths": {
+   "today": {
+    "allowed": 0.606,
+    "detached_legal": 0.352,
+    "detached_by_right": 0.352,
+    "internal_legal": 0.606,
+    "internal_by_right": 0.543,
+    "garage_legal": 0.415,
+    "garage_by_right": 0.352,
+    "historic_path": 0.0,
+    "detached_fits": 0.302
+   },
+   "local_reform": {
+    "allowed": 0.606,
+    "detached_legal": 0.352,
+    "detached_by_right": 0.352,
+    "internal_legal": 0.606,
+    "internal_by_right": 0.543,
+    "garage_legal": 0.415,
+    "garage_by_right": 0.352,
+    "historic_path": 0.0,
+    "detached_fits": 0.302
+   },
+   "state_reform": {
+    "allowed": 1.0,
+    "detached_legal": 1.0,
+    "detached_by_right": 1.0,
+    "internal_legal": 1.0,
+    "internal_by_right": 1.0,
+    "garage_legal": 1.0,
+    "garage_by_right": 1.0,
+    "historic_path": 0.0,
+    "detached_fits": 0.681
+   }
+  },
+  "terrain": {
+   "with_terrain": 1.0,
+   "steep_site": 0.033,
+   "slope_class": {
+    "ordinary": 0.874,
+    "moderate": 0.093,
+    "steep": 0.033
+   },
+   "today": {
+    "fits": 0.302,
+    "fits_spot_steep": 0.01,
+    "fits_spot_moderate": 0.027,
+    "fits_gentle": 0.297,
+    "steep_among_fits": 0.032
+   },
+   "local_reform": {
+    "fits": 0.302,
+    "fits_spot_steep": 0.01,
+    "fits_spot_moderate": 0.027,
+    "fits_gentle": 0.297,
+    "steep_among_fits": 0.032
+   },
+   "state_reform": {
+    "fits": 0.681,
+    "fits_spot_steep": 0.023,
+    "fits_spot_moderate": 0.064,
+    "fits_gentle": 0.667,
+    "steep_among_fits": 0.034
+   }
+  }
+ },
+ "by_type": {
+  "rowhouse": {
+   "lots": 5177,
+   "allowed_today": 0.536,
+   "fit_400": 0.265,
+   "fit_600": 0.18,
+   "fit_800": 0.124,
+   "fit_1000": 0.082,
+   "median_largest_sqft": 612.5,
+   "largest_over_ceiling": 0.001,
+   "garage_candidate": 0.087,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.368,
+   "top_limiting": {
+    "type_not_allowed": 0.388,
+    "not_allowed": 0.165,
+    "yard_space": 0.16,
+    "building_coverage": 0.124,
+    "no_room": 0.085
+   },
+   "edge_confidence": {
+    "high": 0.8,
+    "low": 0.178,
+    "medium": 0.022
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.201,
+   "paths": {
+    "today": {
+     "allowed": 0.536,
+     "detached_legal": 0.447,
+     "detached_by_right": 0.447,
+     "internal_legal": 0.536,
+     "internal_by_right": 0.447,
+     "garage_legal": 0.536,
+     "garage_by_right": 0.447,
+     "historic_path": 0.0,
+     "detached_fits": 0.349
+    },
+    "local_reform": {
+     "allowed": 0.536,
+     "detached_legal": 0.447,
+     "detached_by_right": 0.447,
+     "internal_legal": 0.536,
+     "internal_by_right": 0.447,
+     "garage_legal": 0.536,
+     "garage_by_right": 0.447,
+     "historic_path": 0.0,
+     "detached_fits": 0.349
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.69
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.052,
+    "slope_class": {
+     "ordinary": 0.827,
+     "moderate": 0.121,
+     "steep": 0.052
+    },
+    "today": {
+     "fits": 0.349,
+     "fits_spot_steep": 0.017,
+     "fits_spot_moderate": 0.038,
+     "fits_gentle": 0.336,
+     "steep_among_fits": 0.049
+    },
+    "local_reform": {
+     "fits": 0.349,
+     "fits_spot_steep": 0.017,
+     "fits_spot_moderate": 0.038,
+     "fits_gentle": 0.336,
+     "steep_among_fits": 0.049
+    },
+    "state_reform": {
+     "fits": 0.69,
+     "fits_spot_steep": 0.037,
+     "fits_spot_moderate": 0.088,
+     "fits_gentle": 0.653,
+     "steep_among_fits": 0.054
+    }
+   }
+  },
+  "semi_detached": {
+   "lots": 6529,
+   "allowed_today": 0.613,
+   "fit_400": 0.333,
+   "fit_600": 0.258,
+   "fit_800": 0.188,
+   "fit_1000": 0.116,
+   "median_largest_sqft": 769.5,
+   "largest_over_ceiling": 0.001,
+   "garage_candidate": 0.218,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.469,
+   "top_limiting": {
+    "type_not_allowed": 0.471,
+    "yard_space": 0.227,
+    "size_cap": 0.11,
+    "not_allowed": 0.073,
+    "building_coverage": 0.062
+   },
+   "edge_confidence": {
+    "high": 0.862,
+    "low": 0.133,
+    "medium": 0.005
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.341,
+   "paths": {
+    "today": {
+     "allowed": 0.613,
+     "detached_legal": 0.456,
+     "detached_by_right": 0.456,
+     "internal_legal": 0.613,
+     "internal_by_right": 0.456,
+     "garage_legal": 0.613,
+     "garage_by_right": 0.456,
+     "historic_path": 0.0,
+     "detached_fits": 0.395
+    },
+    "local_reform": {
+     "allowed": 0.613,
+     "detached_legal": 0.456,
+     "detached_by_right": 0.456,
+     "internal_legal": 0.613,
+     "internal_by_right": 0.456,
+     "garage_legal": 0.613,
+     "garage_by_right": 0.456,
+     "historic_path": 0.0,
+     "detached_fits": 0.395
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.755
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.037,
+    "slope_class": {
+     "ordinary": 0.838,
+     "moderate": 0.125,
+     "steep": 0.037
+    },
+    "today": {
+     "fits": 0.395,
+     "fits_spot_steep": 0.011,
+     "fits_spot_moderate": 0.052,
+     "fits_gentle": 0.382,
+     "steep_among_fits": 0.029
+    },
+    "local_reform": {
+     "fits": 0.395,
+     "fits_spot_steep": 0.011,
+     "fits_spot_moderate": 0.052,
+     "fits_gentle": 0.382,
+     "steep_among_fits": 0.029
+    },
+    "state_reform": {
+     "fits": 0.755,
+     "fits_spot_steep": 0.027,
+     "fits_spot_moderate": 0.091,
+     "fits_gentle": 0.726,
+     "steep_among_fits": 0.036
+    }
+   }
+  },
+  "single_family_detached": {
+   "lots": 23845,
+   "allowed_today": 0.629,
+   "fit_400": 0.244,
+   "fit_600": 0.221,
+   "fit_800": 0.196,
+   "fit_1000": 0.175,
+   "median_largest_sqft": 1000.0,
+   "largest_over_ceiling": 0.001,
+   "garage_candidate": 0.191,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.577,
+   "top_limiting": {
+    "type_not_allowed": 0.413,
+    "not_allowed": 0.284,
+    "size_cap": 0.171,
+    "building_coverage": 0.085,
+    "yard_space": 0.039
+   },
+   "edge_confidence": {
+    "high": 0.739,
+    "low": 0.252,
+    "medium": 0.01
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.09,
+   "paths": {
+    "today": {
+     "allowed": 0.629,
+     "detached_legal": 0.303,
+     "detached_by_right": 0.303,
+     "internal_legal": 0.629,
+     "internal_by_right": 0.601,
+     "garage_legal": 0.331,
+     "garage_by_right": 0.303,
+     "historic_path": 0.0,
+     "detached_fits": 0.266
+    },
+    "local_reform": {
+     "allowed": 0.629,
+     "detached_legal": 0.303,
+     "detached_by_right": 0.303,
+     "internal_legal": 0.629,
+     "internal_by_right": 0.601,
+     "garage_legal": 0.331,
+     "garage_by_right": 0.303,
+     "historic_path": 0.0,
+     "detached_fits": 0.266
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.653
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.028,
+    "slope_class": {
+     "ordinary": 0.896,
+     "moderate": 0.076,
+     "steep": 0.028
+    },
+    "today": {
+     "fits": 0.266,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.018,
+     "fits_gentle": 0.265,
+     "steep_among_fits": 0.027
+    },
+    "local_reform": {
+     "fits": 0.266,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.018,
+     "fits_gentle": 0.265,
+     "steep_among_fits": 0.027
+    },
+    "state_reform": {
+     "fits": 0.653,
+     "fits_spot_steep": 0.018,
+     "fits_spot_moderate": 0.051,
+     "fits_gentle": 0.648,
+     "steep_among_fits": 0.028
+    }
+   }
+  },
+  "two_family": {
+   "lots": 1616,
+   "allowed_today": 0.454,
+   "fit_400": 0.268,
+   "fit_600": 0.229,
+   "fit_800": 0.199,
+   "fit_1000": 0.164,
+   "median_largest_sqft": 1000.0,
+   "largest_over_ceiling": 0.008,
+   "garage_candidate": 0.309,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.564,
+   "top_limiting": {
+    "type_not_allowed": 0.572,
+    "size_cap": 0.138,
+    "yard_space": 0.121,
+    "not_allowed": 0.079,
+    "building_coverage": 0.048
+   },
+   "edge_confidence": {
+    "high": 0.725,
+    "low": 0.273,
+    "medium": 0.002
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.248,
+   "paths": {
+    "today": {
+     "allowed": 0.454,
+     "detached_legal": 0.349,
+     "detached_by_right": 0.349,
+     "internal_legal": 0.454,
+     "internal_by_right": 0.349,
+     "garage_legal": 0.454,
+     "garage_by_right": 0.349,
+     "historic_path": 0.0,
+     "detached_fits": 0.301
+    },
+    "local_reform": {
+     "allowed": 0.454,
+     "detached_legal": 0.349,
+     "detached_by_right": 0.349,
+     "internal_legal": 0.454,
+     "internal_by_right": 0.349,
+     "garage_legal": 0.454,
+     "garage_by_right": 0.349,
+     "historic_path": 0.0,
+     "detached_fits": 0.301
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.759
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.045,
+    "slope_class": {
+     "ordinary": 0.838,
+     "moderate": 0.117,
+     "steep": 0.045
+    },
+    "today": {
+     "fits": 0.301,
+     "fits_spot_steep": 0.015,
+     "fits_spot_moderate": 0.026,
+     "fits_gentle": 0.295,
+     "steep_among_fits": 0.049
+    },
+    "local_reform": {
+     "fits": 0.301,
+     "fits_spot_steep": 0.015,
+     "fits_spot_moderate": 0.026,
+     "fits_gentle": 0.295,
+     "steep_among_fits": 0.049
+    },
+    "state_reform": {
+     "fits": 0.759,
+     "fits_spot_steep": 0.036,
+     "fits_spot_moderate": 0.083,
+     "fits_gentle": 0.74,
+     "steep_among_fits": 0.047
+    }
+   }
+  }
+ },
+ "by_zoning": {
+  "Bethlehem city RT": {
+   "lots": 7475,
+   "allowed_today": 1.0,
+   "fit_400": 0.757,
+   "fit_600": 0.621,
+   "fit_800": 0.501,
+   "fit_1000": 0.388,
+   "median_largest_sqft": 902.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.259,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.621,
+   "top_limiting": {
+    "size_cap": 0.388,
+    "yard_space": 0.361,
+    "building_coverage": 0.135,
+    "no_room": 0.116
+   },
+   "edge_confidence": {
+    "high": 0.813,
+    "low": 0.186,
+    "medium": 0.002
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.31,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.875
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.875
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.875
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.038,
+    "slope_class": {
+     "ordinary": 0.839,
+     "moderate": 0.123,
+     "steep": 0.038
+    },
+    "today": {
+     "fits": 0.875,
+     "fits_spot_steep": 0.032,
+     "fits_spot_moderate": 0.104,
+     "fits_gentle": 0.85,
+     "steep_among_fits": 0.037
+    },
+    "local_reform": {
+     "fits": 0.875,
+     "fits_spot_steep": 0.032,
+     "fits_spot_moderate": 0.104,
+     "fits_gentle": 0.85,
+     "steep_among_fits": 0.037
+    },
+    "state_reform": {
+     "fits": 0.875,
+     "fits_spot_steep": 0.028,
+     "fits_spot_moderate": 0.103,
+     "fits_gentle": 0.85,
+     "steep_among_fits": 0.033
+    }
+   }
+  },
+  "Bethlehem township MDR": {
+   "lots": 5596,
+   "allowed_today": 0.583,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.124,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.445,
+   "top_limiting": {
+    "type_not_allowed": 0.583,
+    "not_allowed": 0.417
+   },
+   "edge_confidence": {
+    "high": 0.714,
+    "low": 0.271,
+    "medium": 0.015
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.031,
+   "paths": {
+    "today": {
+     "allowed": 0.583,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.583,
+     "internal_by_right": 0.583,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.583,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.583,
+     "internal_by_right": 0.583,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.469
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.01,
+    "slope_class": {
+     "ordinary": 0.927,
+     "moderate": 0.063,
+     "steep": 0.01
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.469,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.036,
+     "fits_gentle": 0.467,
+     "steep_among_fits": 0.015
+    }
+   }
+  },
+  "Hanover township R1-S": {
+   "lots": 2897,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.054,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.619,
+   "top_limiting": {
+    "not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.748,
+    "low": 0.244,
+    "medium": 0.008
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.637
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.002,
+    "slope_class": {
+     "ordinary": 0.974,
+     "moderate": 0.024,
+     "steep": 0.002
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.637,
+     "fits_spot_steep": 0.002,
+     "fits_spot_moderate": 0.017,
+     "fits_gentle": 0.637,
+     "steep_among_fits": 0.003
+    }
+   }
+  },
+  "Easton city SS": {
+   "lots": 2627,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.273,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.631,
+   "top_limiting": {
+    "type_not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.805,
+    "low": 0.174,
+    "medium": 0.021
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.412,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.786
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.053,
+    "slope_class": {
+     "ordinary": 0.837,
+     "moderate": 0.11,
+     "steep": 0.053
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.786,
+     "fits_spot_steep": 0.041,
+     "fits_spot_moderate": 0.09,
+     "fits_gentle": 0.762,
+     "steep_among_fits": 0.052
+    }
+   }
+  },
+  "Easton city WW": {
+   "lots": 2475,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.192,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.397,
+   "top_limiting": {
+    "type_not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.804,
+    "low": 0.195,
+    "medium": 0.001
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.146,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.738
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.059,
+    "slope_class": {
+     "ordinary": 0.753,
+     "moderate": 0.188,
+     "steep": 0.059
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.738,
+     "fits_spot_steep": 0.032,
+     "fits_spot_moderate": 0.112,
+     "fits_gentle": 0.682,
+     "steep_among_fits": 0.044
+    }
+   }
+  },
+  "Bethlehem city RG": {
+   "lots": 1965,
+   "allowed_today": 1.0,
+   "fit_400": 0.937,
+   "fit_600": 0.902,
+   "fit_800": 0.85,
+   "fit_1000": 0.782,
+   "median_largest_sqft": 1000.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.199,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.902,
+   "top_limiting": {
+    "size_cap": 0.782,
+    "yard_space": 0.115,
+    "building_coverage": 0.06,
+    "no_room": 0.043
+   },
+   "edge_confidence": {
+    "high": 0.75,
+    "low": 0.221,
+    "medium": 0.029
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.161,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.957
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.957
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.957
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.019,
+    "slope_class": {
+     "ordinary": 0.942,
+     "moderate": 0.038,
+     "steep": 0.019
+    },
+    "today": {
+     "fits": 0.957,
+     "fits_spot_steep": 0.019,
+     "fits_spot_moderate": 0.036,
+     "fits_gentle": 0.955,
+     "steep_among_fits": 0.02
+    },
+    "local_reform": {
+     "fits": 0.957,
+     "fits_spot_steep": 0.019,
+     "fits_spot_moderate": 0.036,
+     "fits_gentle": 0.955,
+     "steep_among_fits": 0.02
+    },
+    "state_reform": {
+     "fits": 0.957,
+     "fits_spot_steep": 0.012,
+     "fits_spot_moderate": 0.025,
+     "fits_gentle": 0.955,
+     "steep_among_fits": 0.013
+    }
+   }
+  },
+  "Bethlehem city RS": {
+   "lots": 1821,
+   "allowed_today": 1.0,
+   "fit_400": 0.633,
+   "fit_600": 0.487,
+   "fit_800": 0.362,
+   "fit_1000": 0.269,
+   "median_largest_sqft": 753.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.116,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.487,
+   "top_limiting": {
+    "building_coverage": 0.72,
+    "size_cap": 0.268,
+    "no_room": 0.009,
+    "yard_space": 0.002
+   },
+   "edge_confidence": {
+    "high": 0.789,
+    "low": 0.207,
+    "medium": 0.004
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.05,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.782
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.782
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.782
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.013,
+    "slope_class": {
+     "ordinary": 0.948,
+     "moderate": 0.039,
+     "steep": 0.013
+    },
+    "today": {
+     "fits": 0.782,
+     "fits_spot_steep": 0.012,
+     "fits_spot_moderate": 0.033,
+     "fits_gentle": 0.782,
+     "steep_among_fits": 0.015
+    },
+    "local_reform": {
+     "fits": 0.782,
+     "fits_spot_steep": 0.012,
+     "fits_spot_moderate": 0.033,
+     "fits_gentle": 0.782,
+     "steep_among_fits": 0.015
+    },
+    "state_reform": {
+     "fits": 0.782,
+     "fits_spot_steep": 0.013,
+     "fits_spot_moderate": 0.031,
+     "fits_gentle": 0.782,
+     "steep_among_fits": 0.016
+    }
+   }
+  },
+  "Wilson borough R-2": {
+   "lots": 1770,
+   "allowed_today": 1.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.279,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.092,
+   "top_limiting": {
+    "type_not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.862,
+    "low": 0.136,
+    "medium": 0.002
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.545,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.348
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.013,
+    "slope_class": {
+     "ordinary": 0.912,
+     "moderate": 0.075,
+     "steep": 0.013
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.348,
+     "fits_spot_steep": 0.013,
+     "fits_spot_moderate": 0.032,
+     "fits_gentle": 0.332,
+     "steep_among_fits": 0.037
+    }
+   }
+  },
+  "Bethlehem city RR": {
+   "lots": 1213,
+   "allowed_today": 1.0,
+   "fit_400": 0.613,
+   "fit_600": 0.532,
+   "fit_800": 0.458,
+   "fit_1000": 0.407,
+   "median_largest_sqft": 1000.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.109,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.532,
+   "top_limiting": {
+    "building_coverage": 0.592,
+    "size_cap": 0.407,
+    "no_room": 0.001
+   },
+   "edge_confidence": {
+    "high": 0.783,
+    "low": 0.201,
+    "medium": 0.016
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.721
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.721
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.721
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.06,
+    "slope_class": {
+     "ordinary": 0.871,
+     "moderate": 0.068,
+     "steep": 0.06
+    },
+    "today": {
+     "fits": 0.721,
+     "fits_spot_steep": 0.043,
+     "fits_spot_moderate": 0.059,
+     "fits_gentle": 0.721,
+     "steep_among_fits": 0.059
+    },
+    "local_reform": {
+     "fits": 0.721,
+     "fits_spot_steep": 0.043,
+     "fits_spot_moderate": 0.059,
+     "fits_gentle": 0.721,
+     "steep_among_fits": 0.059
+    },
+    "state_reform": {
+     "fits": 0.721,
+     "fits_spot_steep": 0.044,
+     "fits_spot_moderate": 0.06,
+     "fits_gentle": 0.721,
+     "steep_among_fits": 0.061
+    }
+   }
+  },
+  "Easton city CH": {
+   "lots": 1064,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.214,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.664,
+   "top_limiting": {
+    "type_not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.776,
+    "low": 0.222,
+    "medium": 0.002
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.055,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.828
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.135,
+    "slope_class": {
+     "ordinary": 0.651,
+     "moderate": 0.213,
+     "steep": 0.135
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.828,
+     "fits_spot_steep": 0.095,
+     "fits_spot_moderate": 0.156,
+     "fits_gentle": 0.784,
+     "steep_among_fits": 0.115
+    }
+   }
+  },
+  "Lower Saucon township R40": {
+   "lots": 1016,
+   "allowed_today": 0.976,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.242,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.339,
+   "top_limiting": {
+    "type_not_allowed": 0.976,
+    "not_allowed": 0.024
+   },
+   "edge_confidence": {
+    "high": 0.764,
+    "low": 0.224,
+    "medium": 0.012
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.001,
+   "paths": {
+    "today": {
+     "allowed": 0.976,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.976,
+     "internal_by_right": 0.976,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.976,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.976,
+     "internal_by_right": 0.976,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.385
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.059,
+    "slope_class": {
+     "ordinary": 0.834,
+     "moderate": 0.107,
+     "steep": 0.059
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.385,
+     "fits_spot_steep": 0.031,
+     "fits_spot_moderate": 0.069,
+     "fits_gentle": 0.384,
+     "steep_among_fits": 0.079
+    }
+   }
+  },
+  "Lower Saucon township R20": {
+   "lots": 903,
+   "allowed_today": 0.978,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.124,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.212,
+   "top_limiting": {
+    "type_not_allowed": 0.978,
+    "not_allowed": 0.022
+   },
+   "edge_confidence": {
+    "high": 0.67,
+    "low": 0.318,
+    "medium": 0.012
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.017,
+   "paths": {
+    "today": {
+     "allowed": 0.978,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.978,
+     "internal_by_right": 0.978,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.978,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.978,
+     "internal_by_right": 0.978,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.296
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.011,
+    "slope_class": {
+     "ordinary": 0.928,
+     "moderate": 0.061,
+     "steep": 0.011
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.296,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.027,
+     "fits_gentle": 0.295,
+     "steep_among_fits": 0.022
+    }
+   }
+  },
+  "Lower Saucon township RA": {
+   "lots": 885,
+   "allowed_today": 0.992,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.358,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.484,
+   "top_limiting": {
+    "type_not_allowed": 0.992,
+    "not_allowed": 0.008
+   },
+   "edge_confidence": {
+    "high": 0.755,
+    "low": 0.219,
+    "medium": 0.026
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.992,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.992,
+     "internal_by_right": 0.992,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.992,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.992,
+     "internal_by_right": 0.992,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.485
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.11,
+    "slope_class": {
+     "ordinary": 0.628,
+     "moderate": 0.262,
+     "steep": 0.11
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.485,
+     "fits_spot_steep": 0.059,
+     "fits_spot_moderate": 0.122,
+     "fits_gentle": 0.485,
+     "steep_among_fits": 0.121
+    }
+   }
+  },
+  "Bethlehem township RR": {
+   "lots": 697,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.121,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.729,
+   "top_limiting": {
+    "not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.769,
+    "low": 0.224,
+    "medium": 0.007
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.729
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.0,
+    "slope_class": {
+     "ordinary": 0.994,
+     "moderate": 0.006
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.729,
+     "fits_spot_steep": 0.001,
+     "fits_spot_moderate": 0.004,
+     "fits_gentle": 0.729,
+     "steep_among_fits": 0.002
+    }
+   }
+  },
+  "Bethlehem township LDR": {
+   "lots": 662,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.076,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.722,
+   "top_limiting": {
+    "not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.715,
+    "low": 0.284,
+    "medium": 0.002
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.724
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.0,
+    "slope_class": {
+     "ordinary": 0.977,
+     "moderate": 0.023
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.724,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.015,
+     "fits_gentle": 0.724,
+     "steep_among_fits": 0.0
+    }
+   }
+  },
+  "Bethlehem city CL": {
+   "lots": 431,
+   "allowed_today": 1.0,
+   "fit_400": 0.682,
+   "fit_600": 0.517,
+   "fit_800": 0.411,
+   "fit_1000": 0.304,
+   "median_largest_sqft": 784.0,
+   "largest_over_ceiling": 0.102,
+   "garage_candidate": 0.172,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.517,
+   "top_limiting": {
+    "yard_space": 0.833,
+    "no_room": 0.167
+   },
+   "edge_confidence": {
+    "high": 0.852,
+    "low": 0.148
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.081,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.833
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.833
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.833
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.009,
+    "slope_class": {
+     "ordinary": 0.94,
+     "moderate": 0.051,
+     "steep": 0.009
+    },
+    "today": {
+     "fits": 0.833,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.044,
+     "fits_gentle": 0.819,
+     "steep_among_fits": 0.008
+    },
+    "local_reform": {
+     "fits": 0.833,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.044,
+     "fits_gentle": 0.819,
+     "steep_among_fits": 0.008
+    },
+    "state_reform": {
+     "fits": 0.833,
+     "fits_spot_steep": 0.007,
+     "fits_spot_moderate": 0.044,
+     "fits_gentle": 0.819,
+     "steep_among_fits": 0.008
+    }
+   }
+  },
+  "Hanover township R1-U": {
+   "lots": 424,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.021,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.792,
+   "top_limiting": {
+    "not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.807,
+    "low": 0.191,
+    "medium": 0.002
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.835
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.0,
+    "slope_class": {
+     "ordinary": 0.974,
+     "moderate": 0.026
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.835,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.033,
+     "fits_gentle": 0.835,
+     "steep_among_fits": 0.0
+    }
+   }
+  },
+  "Bethlehem township AG": {
+   "lots": 356,
+   "allowed_today": 0.862,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.152,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.677,
+   "top_limiting": {
+    "type_not_allowed": 0.862,
+    "not_allowed": 0.138
+   },
+   "edge_confidence": {
+    "high": 0.615,
+    "low": 0.371,
+    "medium": 0.014
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.862,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.862,
+     "internal_by_right": 0.862,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.862,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.862,
+     "internal_by_right": 0.862,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.677
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.008,
+    "slope_class": {
+     "ordinary": 0.975,
+     "moderate": 0.017,
+     "steep": 0.008
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.677,
+     "fits_spot_steep": 0.003,
+     "fits_spot_moderate": 0.008,
+     "fits_gentle": 0.677,
+     "steep_among_fits": 0.004
+    }
+   }
+  },
+  "Wilson borough R-1": {
+   "lots": 339,
+   "allowed_today": 1.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.268,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.307,
+   "top_limiting": {
+    "type_not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.785,
+    "low": 0.215
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.463,
+   "paths": {
+    "today": {
+     "allowed": 1.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 1.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.678
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.038,
+    "slope_class": {
+     "ordinary": 0.788,
+     "moderate": 0.174,
+     "steep": 0.038
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.678,
+     "fits_spot_steep": 0.065,
+     "fits_spot_moderate": 0.115,
+     "fits_gentle": 0.664,
+     "steep_among_fits": 0.096
+    }
+   }
+  },
+  "Bethlehem township MHDR": {
+   "lots": 333,
+   "allowed_today": 0.622,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.024,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.616,
+   "top_limiting": {
+    "type_not_allowed": 0.622,
+    "not_allowed": 0.378
+   },
+   "edge_confidence": {
+    "high": 0.718,
+    "low": 0.219,
+    "medium": 0.063
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.622,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.622,
+     "internal_by_right": 0.622,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.622,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.622,
+     "internal_by_right": 0.622,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.718
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.006,
+    "slope_class": {
+     "ordinary": 0.943,
+     "moderate": 0.051,
+     "steep": 0.006
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.718,
+     "fits_spot_steep": 0.003,
+     "fits_spot_moderate": 0.039,
+     "fits_gentle": 0.715,
+     "steep_among_fits": 0.004
+    }
+   }
+  },
+  "Lower Saucon township R12": {
+   "lots": 317,
+   "allowed_today": 0.893,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.293,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.136,
+   "top_limiting": {
+    "type_not_allowed": 0.893,
+    "not_allowed": 0.107
+   },
+   "edge_confidence": {
+    "high": 0.722,
+    "low": 0.262,
+    "medium": 0.016
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.025,
+   "paths": {
+    "today": {
+     "allowed": 0.893,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.893,
+     "internal_by_right": 0.893,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.893,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.893,
+     "internal_by_right": 0.893,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.189
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.057,
+    "slope_class": {
+     "ordinary": 0.789,
+     "moderate": 0.155,
+     "steep": 0.057
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.189,
+     "fits_spot_steep": 0.013,
+     "fits_spot_moderate": 0.025,
+     "fits_gentle": 0.189,
+     "steep_among_fits": 0.067
+    }
+   }
+  }
+ },
+ "by_council_district": {},
+ "by_town": {
+  "Bethlehem city": {
+   "lots": 13163,
+   "allowed_today": 0.994,
+   "fit_400": 0.745,
+   "fit_600": 0.627,
+   "fit_800": 0.522,
+   "fit_1000": 0.426,
+   "median_largest_sqft": 998.0,
+   "largest_over_ceiling": 0.004,
+   "garage_candidate": 0.212,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.632,
+   "top_limiting": {
+    "size_cap": 0.412,
+    "yard_space": 0.261,
+    "building_coverage": 0.24,
+    "no_room": 0.081,
+    "not_allowed": 0.006
+   },
+   "edge_confidence": {
+    "high": 0.798,
+    "low": 0.194,
+    "medium": 0.007
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.212,
+   "paths": {
+    "today": {
+     "allowed": 0.994,
+     "detached_legal": 0.994,
+     "detached_by_right": 0.994,
+     "internal_legal": 0.994,
+     "internal_by_right": 0.994,
+     "garage_legal": 0.994,
+     "garage_by_right": 0.994,
+     "historic_path": 0.0,
+     "detached_fits": 0.852
+    },
+    "local_reform": {
+     "allowed": 0.994,
+     "detached_legal": 0.994,
+     "detached_by_right": 0.994,
+     "internal_legal": 0.994,
+     "internal_by_right": 0.994,
+     "garage_legal": 0.994,
+     "garage_by_right": 0.994,
+     "historic_path": 0.0,
+     "detached_fits": 0.852
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.859
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.032,
+    "slope_class": {
+     "ordinary": 0.877,
+     "moderate": 0.091,
+     "steep": 0.032
+    },
+    "today": {
+     "fits": 0.852,
+     "fits_spot_steep": 0.027,
+     "fits_spot_moderate": 0.076,
+     "fits_gentle": 0.838,
+     "steep_among_fits": 0.032
+    },
+    "local_reform": {
+     "fits": 0.852,
+     "fits_spot_steep": 0.027,
+     "fits_spot_moderate": 0.076,
+     "fits_gentle": 0.838,
+     "steep_among_fits": 0.032
+    },
+    "state_reform": {
+     "fits": 0.859,
+     "fits_spot_steep": 0.024,
+     "fits_spot_moderate": 0.075,
+     "fits_gentle": 0.844,
+     "steep_among_fits": 0.028
+    }
+   }
+  },
+  "Bethlehem township": {
+   "lots": 7963,
+   "allowed_today": 0.474,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.115,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.506,
+   "top_limiting": {
+    "not_allowed": 0.526,
+    "type_not_allowed": 0.474
+   },
+   "edge_confidence": {
+    "high": 0.691,
+    "low": 0.294,
+    "medium": 0.015
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.022,
+   "paths": {
+    "today": {
+     "allowed": 0.474,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.474,
+     "internal_by_right": 0.474,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.474,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.474,
+     "internal_by_right": 0.474,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.536
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.009,
+    "slope_class": {
+     "ordinary": 0.941,
+     "moderate": 0.051,
+     "steep": 0.009
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.536,
+     "fits_spot_steep": 0.006,
+     "fits_spot_moderate": 0.03,
+     "fits_gentle": 0.534,
+     "steep_among_fits": 0.011
+    }
+   }
+  },
+  "Easton city": {
+   "lots": 6601,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.222,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.53,
+   "top_limiting": {
+    "type_not_allowed": 0.972,
+    "not_allowed": 0.028
+   },
+   "edge_confidence": {
+    "high": 0.799,
+    "low": 0.192,
+    "medium": 0.009
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.24,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.765
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.076,
+    "slope_class": {
+     "ordinary": 0.765,
+     "moderate": 0.16,
+     "steep": 0.076
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.765,
+     "fits_spot_steep": 0.05,
+     "fits_spot_moderate": 0.11,
+     "fits_gentle": 0.723,
+     "steep_among_fits": 0.066
+    }
+   }
+  },
+  "Hanover township": {
+   "lots": 3472,
+   "allowed_today": 0.0,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.054,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.63,
+   "top_limiting": {
+    "not_allowed": 1.0
+   },
+   "edge_confidence": {
+    "high": 0.759,
+    "low": 0.233,
+    "medium": 0.008
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.0,
+   "paths": {
+    "today": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.0,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.0,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.656
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.001,
+    "slope_class": {
+     "ordinary": 0.973,
+     "moderate": 0.026,
+     "steep": 0.001
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.656,
+     "fits_spot_steep": 0.001,
+     "fits_spot_moderate": 0.022,
+     "fits_gentle": 0.656,
+     "steep_among_fits": 0.002
+    }
+   }
+  },
+  "Lower Saucon township": {
+   "lots": 3482,
+   "allowed_today": 0.953,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.25,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.35,
+   "top_limiting": {
+    "type_not_allowed": 0.953,
+    "not_allowed": 0.047
+   },
+   "edge_confidence": {
+    "high": 0.731,
+    "low": 0.252,
+    "medium": 0.018
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.007,
+   "paths": {
+    "today": {
+     "allowed": 0.953,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.953,
+     "internal_by_right": 0.953,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.953,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.953,
+     "internal_by_right": 0.953,
+     "garage_legal": 0.0,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.394
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.056,
+    "slope_class": {
+     "ordinary": 0.807,
+     "moderate": 0.138,
+     "steep": 0.056
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.394,
+     "fits_spot_steep": 0.03,
+     "fits_spot_moderate": 0.067,
+     "fits_gentle": 0.393,
+     "steep_among_fits": 0.075
+    }
+   }
+  },
+  "Wilson borough": {
+   "lots": 2486,
+   "allowed_today": 0.939,
+   "fit_400": 0.0,
+   "fit_600": 0.0,
+   "fit_800": 0.0,
+   "fit_1000": 0.0,
+   "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.281,
+   "two_units": 0.0,
+   "fit_600_state_reform": 0.149,
+   "top_limiting": {
+    "type_not_allowed": 0.939,
+    "not_allowed": 0.061
+   },
+   "edge_confidence": {
+    "high": 0.84,
+    "low": 0.154,
+    "medium": 0.007
+   },
+   "steep_slope": 0.0,
+   "landslide": 0.0,
+   "steep_or_landslide": 0.0,
+   "alley_rear": 0.499,
+   "paths": {
+    "today": {
+     "allowed": 0.939,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.939,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.939,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "local_reform": {
+     "allowed": 0.939,
+     "detached_legal": 0.0,
+     "detached_by_right": 0.0,
+     "internal_legal": 0.939,
+     "internal_by_right": 0.0,
+     "garage_legal": 0.939,
+     "garage_by_right": 0.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.0
+    },
+    "state_reform": {
+     "allowed": 1.0,
+     "detached_legal": 1.0,
+     "detached_by_right": 1.0,
+     "internal_legal": 1.0,
+     "internal_by_right": 1.0,
+     "garage_legal": 1.0,
+     "garage_by_right": 1.0,
+     "historic_path": 0.0,
+     "detached_fits": 0.416
+    }
+   },
+   "terrain": {
+    "with_terrain": 1.0,
+    "steep_site": 0.019,
+    "slope_class": {
+     "ordinary": 0.886,
+     "moderate": 0.095,
+     "steep": 0.019
+    },
+    "today": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "local_reform": {
+     "fits": 0.0,
+     "fits_spot_steep": 0.0,
+     "fits_spot_moderate": 0.0,
+     "fits_gentle": 0.0,
+     "steep_among_fits": 0.0
+    },
+    "state_reform": {
+     "fits": 0.416,
+     "fits_spot_steep": 0.021,
+     "fits_spot_moderate": 0.047,
+     "fits_gentle": 0.401,
+     "steep_among_fits": 0.049
+    }
+   }
+  }
+ }
+}

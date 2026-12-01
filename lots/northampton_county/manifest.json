@@ -1,0 +1,618 @@
+{
+ "place": "northampton_county",
+ "county_fips": "42095",
+ "crs_local": 2272,
+ "data_version": "northampton_county-20261129-0f81677d82",
+ "schema_version": "1.0",
+ "built_at": "2026-11-29T20:49:46",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-29"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-29"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-29"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-28",
+  "pa_northampton_bethlehem": "2026-11-26",
+  "pa_northampton_bethlehem_township": "2026-11-14",
+  "pa_northampton_easton": "2026-11-13",
+  "pa_northampton_hanover": "2026-11-16",
+  "pa_northampton_lower_saucon": "2026-11-26",
+  "pa_northampton_wilson": "2026-11-17",
+  "sb1346": "2026-11-28"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_northampton_bethlehem",
+   "municipality": "Bethlehem city",
+   "geoid": "4209506088",
+   "lots": 13163
+  },
+  {
+   "rule_file": "pa_northampton_bethlehem_township",
+   "municipality": "Bethlehem township",
+   "geoid": "4209506096",
+   "lots": 7963
+  },
+  {
+   "rule_file": "pa_northampton_easton",
+   "municipality": "Easton city",
+   "geoid": "4209521648",
+   "lots": 6601
+  },
+  {
+   "rule_file": "pa_northampton_hanover",
+   "municipality": "Hanover township",
+   "geoid": "4209532432",
+   "lots": 3472
+  },
+  {
+   "rule_file": "pa_northampton_lower_saucon",
+   "municipality": "Lower Saucon township",
+   "geoid": "4209545104",
+   "lots": 3482
+  },
+  {
+   "rule_file": "pa_northampton_wilson",
+   "municipality": "Wilson borough",
+   "geoid": "4209585592",
+   "lots": 2486
+  }
+ ],
+ "counts": {
+  "lots": 37167,
+  "tracts": 38,
+  "errors": 0,
+  "tracts_in_progress_log": 38,
+  "allowed_today": 22509,
+  "allowed_local_reform": 22509,
+  "allowed_state_reform": 37167,
+  "detached_fits_today": 11220,
+  "detached_fits_local_reform": 11220,
+  "detached_fits_state_reform": 25303
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 138630298,
+  "largest_detail_bytes": 1419005,
+  "largest_detail_file": "42095010500.json.gz",
+  "geometry_files_bytes": 13990607,
+  "largest_geometry_bytes": 1090217,
+  "largest_geometry_file": "42095017607.geom.json.gz",
+  "split_tracts": [
+   "42095010100",
+   "42095010200",
+   "42095010300",
+   "42095010400",
+   "42095010500",
+   "42095010601",
+   "42095010602",
+   "42095010700",
+   "42095010800",
+   "42095010900",
+   "42095011200",
+   "42095011300",
+   "42095014100",
+   "42095014200",
+   "42095014300",
+   "42095014500",
+   "42095014600",
+   "42095014700",
+   "42095017200",
+   "42095017300",
+   "42095017603",
+   "42095017604",
+   "42095017605",
+   "42095017606",
+   "42095017607",
+   "42095017702",
+   "42095017703",
+   "42095017704",
+   "42095018001",
+   "42095018003",
+   "42095018004"
+  ]
+ },
+ "tracts": {
+  "42095010100": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010100.json.gz",
+    "42095010100.geom.json.gz",
+    "42095010100.p2.json.gz",
+    "42095010100.p3.json.gz"
+   ],
+   "lots": 871,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:06"
+  },
+  "42095010200": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010200.json.gz",
+    "42095010200.geom.json.gz",
+    "42095010200.p2.json.gz",
+    "42095010200.p3.json.gz",
+    "42095010200.p4.json.gz"
+   ],
+   "lots": 1320,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:36"
+  },
+  "42095010300": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010300.json.gz",
+    "42095010300.geom.json.gz",
+    "42095010300.p2.json.gz",
+    "42095010300.p3.json.gz",
+    "42095010300.p4.json.gz"
+   ],
+   "lots": 1221,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:14"
+  },
+  "42095010400": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010400.json.gz",
+    "42095010400.geom.json.gz",
+    "42095010400.p2.json.gz",
+    "42095010400.p3.json.gz",
+    "42095010400.p4.json.gz",
+    "42095010400.p5.json.gz"
+   ],
+   "lots": 1719,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:41"
+  },
+  "42095010500": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010500.json.gz",
+    "42095010500.geom.json.gz"
+   ],
+   "lots": 427,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:26"
+  },
+  "42095010601": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010601.json.gz",
+    "42095010601.geom.json.gz",
+    "42095010601.p2.json.gz",
+    "42095010601.p3.json.gz",
+    "42095010601.p4.json.gz"
+   ],
+   "lots": 1541,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:01"
+  },
+  "42095010602": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010602.json.gz",
+    "42095010602.geom.json.gz",
+    "42095010602.p2.json.gz",
+    "42095010602.p3.json.gz"
+   ],
+   "lots": 1073,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:51"
+  },
+  "42095010700": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010700.json.gz",
+    "42095010700.geom.json.gz",
+    "42095010700.p2.json.gz",
+    "42095010700.p3.json.gz",
+    "42095010700.p4.json.gz"
+   ],
+   "lots": 1274,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:05"
+  },
+  "42095010800": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010800.json.gz",
+    "42095010800.geom.json.gz"
+   ],
+   "lots": 428,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:58"
+  },
+  "42095010900": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095010900.json.gz",
+    "42095010900.geom.json.gz",
+    "42095010900.p2.json.gz",
+    "42095010900.p3.json.gz"
+   ],
+   "lots": 933,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:33"
+  },
+  "42095011000": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095011000.json.gz"
+   ],
+   "lots": 247,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:08"
+  },
+  "42095011100": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095011100.json.gz"
+   ],
+   "lots": 72,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:11"
+  },
+  "42095011200": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095011200.json.gz",
+    "42095011200.geom.json.gz",
+    "42095011200.p2.json.gz",
+    "42095011200.p3.json.gz",
+    "42095011200.p4.json.gz"
+   ],
+   "lots": 1364,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:51"
+  },
+  "42095011300": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095011300.json.gz",
+    "42095011300.geom.json.gz",
+    "42095011300.p2.json.gz"
+   ],
+   "lots": 671,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:43"
+  },
+  "42095014100": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014100.json.gz",
+    "42095014100.geom.json.gz",
+    "42095014100.p2.json.gz",
+    "42095014100.p3.json.gz",
+    "42095014100.p4.json.gz"
+   ],
+   "lots": 1119,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:05"
+  },
+  "42095014200": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014200.json.gz",
+    "42095014200.geom.json.gz",
+    "42095014200.p2.json.gz",
+    "42095014200.p3.json.gz",
+    "42095014200.p4.json.gz",
+    "42095014200.p5.json.gz"
+   ],
+   "lots": 1560,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:08"
+  },
+  "42095014300": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014300.json.gz",
+    "42095014300.geom.json.gz",
+    "42095014300.p2.json.gz",
+    "42095014300.p3.json.gz"
+   ],
+   "lots": 1017,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:10"
+  },
+  "42095014400": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014400.json.gz"
+   ],
+   "lots": 265,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:09"
+  },
+  "42095014500": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014500.json.gz",
+    "42095014500.geom.json.gz",
+    "42095014500.p2.json.gz",
+    "42095014500.p3.json.gz"
+   ],
+   "lots": 956,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:29"
+  },
+  "42095014600": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014600.json.gz",
+    "42095014600.geom.json.gz",
+    "42095014600.p2.json.gz",
+    "42095014600.p3.json.gz"
+   ],
+   "lots": 796,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:24"
+  },
+  "42095014700": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095014700.json.gz",
+    "42095014700.geom.json.gz",
+    "42095014700.p2.json.gz",
+    "42095014700.p3.json.gz"
+   ],
+   "lots": 884,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:25"
+  },
+  "42095016500": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095016500.json.gz"
+   ],
+   "lots": 7,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:25"
+  },
+  "42095017103": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017103.json.gz"
+   ],
+   "lots": 4,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:25"
+  },
+  "42095017200": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017200.json.gz",
+    "42095017200.geom.json.gz",
+    "42095017200.p2.json.gz",
+    "42095017200.p3.json.gz",
+    "42095017200.p4.json.gz",
+    "42095017200.p5.json.gz",
+    "42095017200.p6.json.gz",
+    "42095017200.p7.json.gz",
+    "42095017200.p8.json.gz"
+   ],
+   "lots": 1991,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:58"
+  },
+  "42095017300": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017300.json.gz",
+    "42095017300.geom.json.gz",
+    "42095017300.p2.json.gz"
+   ],
+   "lots": 495,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:34"
+  },
+  "42095017501": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017501.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:29"
+  },
+  "42095017502": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017502.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:29"
+  },
+  "42095017603": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017603.json.gz",
+    "42095017603.geom.json.gz",
+    "42095017603.p2.json.gz",
+    "42095017603.p3.json.gz",
+    "42095017603.p4.json.gz"
+   ],
+   "lots": 1461,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:50"
+  },
+  "42095017604": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017604.json.gz",
+    "42095017604.geom.json.gz",
+    "42095017604.p2.json.gz"
+   ],
+   "lots": 1372,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:58"
+  },
+  "42095017605": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017605.json.gz",
+    "42095017605.geom.json.gz",
+    "42095017605.p2.json.gz"
+   ],
+   "lots": 1013,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:13"
+  },
+  "42095017606": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017606.json.gz",
+    "42095017606.geom.json.gz",
+    "42095017606.p2.json.gz",
+    "42095017606.p3.json.gz"
+   ],
+   "lots": 1694,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:29"
+  },
+  "42095017607": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017607.json.gz",
+    "42095017607.geom.json.gz",
+    "42095017607.p2.json.gz",
+    "42095017607.p3.json.gz",
+    "42095017607.p4.json.gz"
+   ],
+   "lots": 2420,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:43"
+  },
+  "42095017702": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017702.json.gz",
+    "42095017702.geom.json.gz",
+    "42095017702.p2.json.gz",
+    "42095017702.p3.json.gz",
+    "42095017702.p4.json.gz"
+   ],
+   "lots": 904,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:27"
+  },
+  "42095017703": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017703.json.gz",
+    "42095017703.geom.json.gz",
+    "42095017703.p2.json.gz",
+    "42095017703.p3.json.gz"
+   ],
+   "lots": 880,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:45"
+  },
+  "42095017704": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095017704.json.gz",
+    "42095017704.geom.json.gz",
+    "42095017704.p2.json.gz",
+    "42095017704.p3.json.gz",
+    "42095017704.p4.json.gz",
+    "42095017704.p5.json.gz",
+    "42095017704.p6.json.gz"
+   ],
+   "lots": 1681,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:03"
+  },
+  "42095018001": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095018001.json.gz",
+    "42095018001.geom.json.gz",
+    "42095018001.p2.json.gz",
+    "42095018001.p3.json.gz",
+    "42095018001.p4.json.gz",
+    "42095018001.p5.json.gz"
+   ],
+   "lots": 1414,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:44"
+  },
+  "42095018003": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095018003.json.gz",
+    "42095018003.geom.json.gz",
+    "42095018003.p2.json.gz",
+    "42095018003.p3.json.gz"
+   ],
+   "lots": 774,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:14"
+  },
+  "42095018004": {
+   "data_version": "northampton_county-20261129-0f81677d82",
+   "files": [
+    "42095018004.json.gz",
+    "42095018004.geom.json.gz",
+    "42095018004.p2.json.gz",
+    "42095018004.p3.json.gz",
+    "42095018004.p4.json.gz",
+    "42095018004.p5.json.gz"
+   ],
+   "lots": 1296,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:36"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_Northcentral_2019_B19",
+  "title": "USGS 3DEP 1 m DEM, project PA_Northcentral_2019_B19",
+  "flown_from": "2019-03-20",
+  "flown_to": "2019-11-23",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "6703f0ceb2",
+  "tracts_done": 38,
+  "backup_before_terrain": "lots-northampton_county-pre-terrain-northampton_county-20261129-56a5300bd1"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
+ }
+}
