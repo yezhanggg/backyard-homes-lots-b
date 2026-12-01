@@ -1,0 +1,1036 @@
+{
+ "place": "lancaster_county",
+ "county_fips": "42071",
+ "crs_local": 2272,
+ "data_version": "lancaster_county-20261129-fab62bcb54",
+ "schema_version": "1.0",
+ "built_at": "2026-11-29T20:56:26",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-29"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-29"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-29"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-28",
+  "pa_lancaster_east_donegal": "2026-11-17",
+  "pa_lancaster_east_hempfield": "2026-11-29",
+  "pa_lancaster_east_lampeter": "2026-11-14",
+  "pa_lancaster_elizabethtown": "2026-11-26",
+  "pa_lancaster_lancaster": "2026-11-11",
+  "pa_lancaster_lancaster_township": "2026-11-14",
+  "pa_lancaster_manheim": "2026-11-11",
+  "pa_lancaster_mount_joy": "2026-11-26",
+  "pa_lancaster_penn": "2026-11-13",
+  "pa_lancaster_warwick": "2026-11-26",
+  "pa_lancaster_west_earl": "2026-11-17",
+  "pa_lancaster_west_hempfield": "2026-11-14",
+  "pa_lancaster_west_lampeter": "2026-11-26",
+  "sb1346": "2026-11-28"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_lancaster_east_hempfield",
+   "municipality": "East Hempfield township",
+   "geoid": "4207121232",
+   "lots": 7867
+  },
+  {
+   "rule_file": "pa_lancaster_east_lampeter",
+   "municipality": "East Lampeter township",
+   "geoid": "4207121344",
+   "lots": 3960
+  },
+  {
+   "rule_file": "pa_lancaster_elizabethtown",
+   "municipality": "Elizabethtown borough",
+   "geoid": "4207123016",
+   "lots": 3084
+  },
+  {
+   "rule_file": "pa_lancaster_lancaster",
+   "municipality": "Lancaster city",
+   "geoid": "4207141216",
+   "lots": 14336
+  },
+  {
+   "rule_file": "pa_lancaster_lancaster_township",
+   "municipality": "Lancaster township",
+   "geoid": "4207141224",
+   "lots": 4810
+  },
+  {
+   "rule_file": "pa_lancaster_manheim",
+   "municipality": "Manheim township",
+   "geoid": "4207146896",
+   "lots": 12427
+  },
+  {
+   "rule_file": "pa_lancaster_mount_joy",
+   "municipality": "Mount Joy township",
+   "geoid": "4207151664",
+   "lots": 3260
+  },
+  {
+   "rule_file": "pa_lancaster_penn",
+   "municipality": "Penn township",
+   "geoid": "4207158840",
+   "lots": 2842
+  },
+  {
+   "rule_file": "pa_lancaster_warwick",
+   "municipality": "Warwick township",
+   "geoid": "4207181168",
+   "lots": 6226
+  },
+  {
+   "rule_file": "pa_lancaster_west_earl",
+   "municipality": "West Earl township",
+   "geoid": "4207182824",
+   "lots": 2191
+  },
+  {
+   "rule_file": "pa_lancaster_west_hempfield",
+   "municipality": "West Hempfield township",
+   "geoid": "4207183152",
+   "lots": 5290
+  },
+  {
+   "rule_file": "pa_lancaster_west_lampeter",
+   "municipality": "West Lampeter township",
+   "geoid": "4207183256",
+   "lots": 4309
+  }
+ ],
+ "counts": {
+  "lots": 70602,
+  "tracts": 66,
+  "errors": 0,
+  "tracts_in_progress_log": 66,
+  "allowed_today": 34197,
+  "allowed_local_reform": 34197,
+  "allowed_state_reform": 70602,
+  "detached_fits_today": 23837,
+  "detached_fits_local_reform": 23837,
+  "detached_fits_state_reform": 57402
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 282385605,
+  "largest_detail_bytes": 1438429,
+  "largest_detail_file": "42071001400.json.gz",
+  "geometry_files_bytes": 37828863,
+  "largest_geometry_bytes": 1500936,
+  "largest_geometry_file": "42071011901.geom.json.gz",
+  "split_tracts": [
+   "42071000200",
+   "42071000300",
+   "42071000400",
+   "42071000500",
+   "42071000600",
+   "42071000700",
+   "42071000800",
+   "42071000900",
+   "42071001000",
+   "42071001100",
+   "42071001200",
+   "42071001400",
+   "42071010301",
+   "42071010302",
+   "42071010601",
+   "42071010602",
+   "42071010701",
+   "42071010702",
+   "42071011502",
+   "42071011503",
+   "42071011504",
+   "42071011600",
+   "42071011701",
+   "42071011704",
+   "42071011705",
+   "42071011706",
+   "42071011707",
+   "42071011801",
+   "42071011802",
+   "42071011803",
+   "42071011805",
+   "42071011806",
+   "42071011807",
+   "42071011901",
+   "42071011903",
+   "42071011904",
+   "42071012103",
+   "42071012105",
+   "42071012106",
+   "42071012107",
+   "42071013001",
+   "42071013002",
+   "42071013202",
+   "42071013203",
+   "42071013204",
+   "42071013301",
+   "42071013303",
+   "42071013305",
+   "42071013306",
+   "42071013400",
+   "42071013502",
+   "42071013503",
+   "42071013504",
+   "42071013505",
+   "42071014700"
+  ]
+ },
+ "tracts": {
+  "42071000100": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000100.json.gz"
+   ],
+   "lots": 217,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:27"
+  },
+  "42071000200": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000200.json.gz",
+    "42071000200.geom.json.gz"
+   ],
+   "lots": 915,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:31"
+  },
+  "42071000300": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000300.json.gz",
+    "42071000300.geom.json.gz",
+    "42071000300.p2.json.gz"
+   ],
+   "lots": 1568,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:39"
+  },
+  "42071000400": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000400.json.gz",
+    "42071000400.geom.json.gz"
+   ],
+   "lots": 819,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:38"
+  },
+  "42071000500": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000500.json.gz",
+    "42071000500.geom.json.gz"
+   ],
+   "lots": 1107,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:47"
+  },
+  "42071000600": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000600.json.gz",
+    "42071000600.geom.json.gz"
+   ],
+   "lots": 912,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:48"
+  },
+  "42071000700": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000700.json.gz",
+    "42071000700.geom.json.gz"
+   ],
+   "lots": 676,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:52"
+  },
+  "42071000800": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000800.json.gz",
+    "42071000800.geom.json.gz"
+   ],
+   "lots": 674,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:56"
+  },
+  "42071000900": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071000900.json.gz",
+    "42071000900.geom.json.gz"
+   ],
+   "lots": 734,
+   "errors": 0,
+   "built_at": "2026-11-29T20:38:58"
+  },
+  "42071001000": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071001000.json.gz",
+    "42071001000.geom.json.gz"
+   ],
+   "lots": 1052,
+   "errors": 0,
+   "built_at": "2026-11-29T20:39:05"
+  },
+  "42071001100": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071001100.json.gz",
+    "42071001100.geom.json.gz"
+   ],
+   "lots": 1125,
+   "errors": 0,
+   "built_at": "2026-11-29T20:39:06"
+  },
+  "42071001200": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071001200.json.gz",
+    "42071001200.geom.json.gz",
+    "42071001200.p2.json.gz"
+   ],
+   "lots": 1819,
+   "errors": 0,
+   "built_at": "2026-11-29T20:39:39"
+  },
+  "42071001400": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071001400.json.gz",
+    "42071001400.geom.json.gz"
+   ],
+   "lots": 1341,
+   "errors": 0,
+   "built_at": "2026-11-29T20:39:23"
+  },
+  "42071010301": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010301.json.gz",
+    "42071010301.geom.json.gz",
+    "42071010301.p2.json.gz",
+    "42071010301.p3.json.gz",
+    "42071010301.p4.json.gz"
+   ],
+   "lots": 1366,
+   "errors": 0,
+   "built_at": "2026-11-29T20:40:37"
+  },
+  "42071010302": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010302.json.gz",
+    "42071010302.geom.json.gz",
+    "42071010302.p2.json.gz",
+    "42071010302.p3.json.gz",
+    "42071010302.p4.json.gz"
+   ],
+   "lots": 1481,
+   "errors": 0,
+   "built_at": "2026-11-29T20:40:58"
+  },
+  "42071010601": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010601.json.gz",
+    "42071010601.geom.json.gz",
+    "42071010601.p2.json.gz",
+    "42071010601.p3.json.gz",
+    "42071010601.p4.json.gz",
+    "42071010601.p5.json.gz"
+   ],
+   "lots": 1365,
+   "errors": 0,
+   "built_at": "2026-11-29T20:41:49"
+  },
+  "42071010602": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010602.json.gz",
+    "42071010602.geom.json.gz",
+    "42071010602.p2.json.gz",
+    "42071010602.p3.json.gz",
+    "42071010602.p4.json.gz",
+    "42071010602.p5.json.gz",
+    "42071010602.p6.json.gz",
+    "42071010602.p7.json.gz"
+   ],
+   "lots": 1888,
+   "errors": 0,
+   "built_at": "2026-11-29T20:42:07"
+  },
+  "42071010701": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010701.json.gz",
+    "42071010701.geom.json.gz",
+    "42071010701.p2.json.gz",
+    "42071010701.p3.json.gz",
+    "42071010701.p4.json.gz",
+    "42071010701.p5.json.gz",
+    "42071010701.p6.json.gz"
+   ],
+   "lots": 1875,
+   "errors": 0,
+   "built_at": "2026-11-29T20:43:01"
+  },
+  "42071010702": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010702.json.gz",
+    "42071010702.geom.json.gz",
+    "42071010702.p2.json.gz",
+    "42071010702.p3.json.gz",
+    "42071010702.p4.json.gz"
+   ],
+   "lots": 1214,
+   "errors": 0,
+   "built_at": "2026-11-29T20:42:52"
+  },
+  "42071010902": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071010902.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T20:42:53"
+  },
+  "42071011400": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011400.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:42:53"
+  },
+  "42071011502": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011502.json.gz",
+    "42071011502.geom.json.gz",
+    "42071011502.p2.json.gz",
+    "42071011502.p3.json.gz",
+    "42071011502.p4.json.gz",
+    "42071011502.p5.json.gz",
+    "42071011502.p6.json.gz",
+    "42071011502.p7.json.gz"
+   ],
+   "lots": 1918,
+   "errors": 0,
+   "built_at": "2026-11-29T20:44:17"
+  },
+  "42071011503": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011503.json.gz",
+    "42071011503.geom.json.gz",
+    "42071011503.p2.json.gz",
+    "42071011503.p3.json.gz",
+    "42071011503.p4.json.gz",
+    "42071011503.p5.json.gz"
+   ],
+   "lots": 1222,
+   "errors": 0,
+   "built_at": "2026-11-29T20:43:56"
+  },
+  "42071011504": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011504.json.gz",
+    "42071011504.geom.json.gz",
+    "42071011504.p2.json.gz",
+    "42071011504.p3.json.gz",
+    "42071011504.p4.json.gz",
+    "42071011504.p5.json.gz",
+    "42071011504.p6.json.gz",
+    "42071011504.p7.json.gz"
+   ],
+   "lots": 2053,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:50"
+  },
+  "42071011505": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011505.json.gz"
+   ],
+   "lots": 95,
+   "errors": 0,
+   "built_at": "2026-11-29T20:44:21"
+  },
+  "42071011600": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011600.json.gz",
+    "42071011600.geom.json.gz",
+    "42071011600.p2.json.gz"
+   ],
+   "lots": 768,
+   "errors": 0,
+   "built_at": "2026-11-29T20:44:49"
+  },
+  "42071011701": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011701.json.gz",
+    "42071011701.geom.json.gz",
+    "42071011701.p2.json.gz",
+    "42071011701.p3.json.gz",
+    "42071011701.p4.json.gz"
+   ],
+   "lots": 1325,
+   "errors": 0,
+   "built_at": "2026-11-29T20:45:46"
+  },
+  "42071011704": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011704.json.gz",
+    "42071011704.geom.json.gz",
+    "42071011704.p2.json.gz",
+    "42071011704.p3.json.gz",
+    "42071011704.p4.json.gz",
+    "42071011704.p5.json.gz"
+   ],
+   "lots": 1694,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:23"
+  },
+  "42071011705": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011705.json.gz",
+    "42071011705.geom.json.gz",
+    "42071011705.p2.json.gz",
+    "42071011705.p3.json.gz"
+   ],
+   "lots": 1064,
+   "errors": 0,
+   "built_at": "2026-11-29T20:46:54"
+  },
+  "42071011706": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011706.json.gz",
+    "42071011706.geom.json.gz",
+    "42071011706.p2.json.gz",
+    "42071011706.p3.json.gz"
+   ],
+   "lots": 1007,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:22"
+  },
+  "42071011707": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011707.json.gz",
+    "42071011707.geom.json.gz",
+    "42071011707.p2.json.gz",
+    "42071011707.p3.json.gz",
+    "42071011707.p4.json.gz",
+    "42071011707.p5.json.gz",
+    "42071011707.p6.json.gz"
+   ],
+   "lots": 2009,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:53"
+  },
+  "42071011801": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011801.json.gz",
+    "42071011801.geom.json.gz",
+    "42071011801.p2.json.gz",
+    "42071011801.p3.json.gz",
+    "42071011801.p4.json.gz"
+   ],
+   "lots": 1174,
+   "errors": 0,
+   "built_at": "2026-11-29T20:47:56"
+  },
+  "42071011802": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011802.json.gz",
+    "42071011802.geom.json.gz",
+    "42071011802.p2.json.gz",
+    "42071011802.p3.json.gz",
+    "42071011802.p4.json.gz",
+    "42071011802.p5.json.gz"
+   ],
+   "lots": 1676,
+   "errors": 0,
+   "built_at": "2026-11-29T20:48:23"
+  },
+  "42071011803": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011803.json.gz",
+    "42071011803.geom.json.gz",
+    "42071011803.p2.json.gz",
+    "42071011803.p3.json.gz",
+    "42071011803.p4.json.gz",
+    "42071011803.p5.json.gz"
+   ],
+   "lots": 1567,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:01"
+  },
+  "42071011805": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011805.json.gz",
+    "42071011805.geom.json.gz",
+    "42071011805.p2.json.gz"
+   ],
+   "lots": 628,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:03"
+  },
+  "42071011806": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011806.json.gz",
+    "42071011806.geom.json.gz",
+    "42071011806.p2.json.gz",
+    "42071011806.p3.json.gz",
+    "42071011806.p4.json.gz"
+   ],
+   "lots": 1140,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:24"
+  },
+  "42071011807": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011807.json.gz",
+    "42071011807.geom.json.gz",
+    "42071011807.p2.json.gz",
+    "42071011807.p3.json.gz",
+    "42071011807.p4.json.gz",
+    "42071011807.p5.json.gz"
+   ],
+   "lots": 1686,
+   "errors": 0,
+   "built_at": "2026-11-29T20:49:57"
+  },
+  "42071011901": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011901.json.gz",
+    "42071011901.geom.json.gz",
+    "42071011901.p2.json.gz",
+    "42071011901.p3.json.gz",
+    "42071011901.p4.json.gz",
+    "42071011901.p5.json.gz",
+    "42071011901.p6.json.gz",
+    "42071011901.p7.json.gz"
+   ],
+   "lots": 2351,
+   "errors": 0,
+   "built_at": "2026-11-29T20:50:22"
+  },
+  "42071011903": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011903.json.gz",
+    "42071011903.geom.json.gz",
+    "42071011903.p2.json.gz",
+    "42071011903.p3.json.gz",
+    "42071011903.p4.json.gz"
+   ],
+   "lots": 1108,
+   "errors": 0,
+   "built_at": "2026-11-29T20:50:29"
+  },
+  "42071011904": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071011904.json.gz",
+    "42071011904.geom.json.gz",
+    "42071011904.p2.json.gz",
+    "42071011904.p3.json.gz"
+   ],
+   "lots": 1038,
+   "errors": 0,
+   "built_at": "2026-11-29T20:50:40"
+  },
+  "42071012001": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071012001.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:50:29"
+  },
+  "42071012103": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071012103.json.gz",
+    "42071012103.geom.json.gz",
+    "42071012103.p2.json.gz",
+    "42071012103.p3.json.gz",
+    "42071012103.p4.json.gz",
+    "42071012103.p5.json.gz"
+   ],
+   "lots": 1343,
+   "errors": 0,
+   "built_at": "2026-11-29T20:51:05"
+  },
+  "42071012105": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071012105.json.gz",
+    "42071012105.geom.json.gz",
+    "42071012105.p2.json.gz",
+    "42071012105.p3.json.gz",
+    "42071012105.p4.json.gz"
+   ],
+   "lots": 1060,
+   "errors": 0,
+   "built_at": "2026-11-29T20:51:06"
+  },
+  "42071012106": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071012106.json.gz",
+    "42071012106.geom.json.gz",
+    "42071012106.p2.json.gz",
+    "42071012106.p3.json.gz",
+    "42071012106.p4.json.gz"
+   ],
+   "lots": 1175,
+   "errors": 0,
+   "built_at": "2026-11-29T20:51:57"
+  },
+  "42071012107": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071012107.json.gz",
+    "42071012107.geom.json.gz",
+    "42071012107.p2.json.gz",
+    "42071012107.p3.json.gz",
+    "42071012107.p4.json.gz",
+    "42071012107.p5.json.gz",
+    "42071012107.p6.json.gz",
+    "42071012107.p7.json.gz",
+    "42071012107.p8.json.gz",
+    "42071012107.p9.json.gz"
+   ],
+   "lots": 2644,
+   "errors": 0,
+   "built_at": "2026-11-29T20:52:21"
+  },
+  "42071012403": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071012403.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:51:57"
+  },
+  "42071013001": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013001.json.gz",
+    "42071013001.geom.json.gz",
+    "42071013001.p2.json.gz",
+    "42071013001.p3.json.gz",
+    "42071013001.p4.json.gz",
+    "42071013001.p5.json.gz",
+    "42071013001.p6.json.gz"
+   ],
+   "lots": 1370,
+   "errors": 0,
+   "built_at": "2026-11-29T20:52:48"
+  },
+  "42071013002": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013002.json.gz",
+    "42071013002.geom.json.gz",
+    "42071013002.p2.json.gz",
+    "42071013002.p3.json.gz",
+    "42071013002.p4.json.gz"
+   ],
+   "lots": 819,
+   "errors": 0,
+   "built_at": "2026-11-29T20:52:50"
+  },
+  "42071013102": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013102.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:52:48"
+  },
+  "42071013202": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013202.json.gz",
+    "42071013202.geom.json.gz",
+    "42071013202.p2.json.gz",
+    "42071013202.p3.json.gz",
+    "42071013202.p4.json.gz",
+    "42071013202.p5.json.gz"
+   ],
+   "lots": 1373,
+   "errors": 0,
+   "built_at": "2026-11-29T20:53:25"
+  },
+  "42071013203": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013203.json.gz",
+    "42071013203.geom.json.gz",
+    "42071013203.p2.json.gz",
+    "42071013203.p3.json.gz",
+    "42071013203.p4.json.gz"
+   ],
+   "lots": 1247,
+   "errors": 0,
+   "built_at": "2026-11-29T20:53:39"
+  },
+  "42071013204": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013204.json.gz",
+    "42071013204.geom.json.gz",
+    "42071013204.p2.json.gz",
+    "42071013204.p3.json.gz",
+    "42071013204.p4.json.gz",
+    "42071013204.p5.json.gz"
+   ],
+   "lots": 1339,
+   "errors": 0,
+   "built_at": "2026-11-29T20:54:11"
+  },
+  "42071013301": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013301.json.gz",
+    "42071013301.geom.json.gz",
+    "42071013301.p2.json.gz",
+    "42071013301.p3.json.gz",
+    "42071013301.p4.json.gz"
+   ],
+   "lots": 996,
+   "errors": 0,
+   "built_at": "2026-11-29T20:54:11"
+  },
+  "42071013303": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013303.json.gz",
+    "42071013303.geom.json.gz",
+    "42071013303.p2.json.gz",
+    "42071013303.p3.json.gz",
+    "42071013303.p4.json.gz",
+    "42071013303.p5.json.gz"
+   ],
+   "lots": 1190,
+   "errors": 0,
+   "built_at": "2026-11-29T20:54:45"
+  },
+  "42071013305": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013305.json.gz",
+    "42071013305.geom.json.gz",
+    "42071013305.p2.json.gz",
+    "42071013305.p3.json.gz"
+   ],
+   "lots": 573,
+   "errors": 0,
+   "built_at": "2026-11-29T20:54:28"
+  },
+  "42071013306": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013306.json.gz",
+    "42071013306.geom.json.gz",
+    "42071013306.p2.json.gz",
+    "42071013306.p3.json.gz",
+    "42071013306.p4.json.gz",
+    "42071013306.p5.json.gz",
+    "42071013306.p6.json.gz"
+   ],
+   "lots": 1574,
+   "errors": 0,
+   "built_at": "2026-11-29T20:55:13"
+  },
+  "42071013400": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013400.json.gz",
+    "42071013400.geom.json.gz",
+    "42071013400.p2.json.gz",
+    "42071013400.p3.json.gz"
+   ],
+   "lots": 807,
+   "errors": 0,
+   "built_at": "2026-11-29T20:55:06"
+  },
+  "42071013502": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013502.json.gz",
+    "42071013502.geom.json.gz",
+    "42071013502.p2.json.gz",
+    "42071013502.p3.json.gz",
+    "42071013502.p4.json.gz",
+    "42071013502.p5.json.gz"
+   ],
+   "lots": 1236,
+   "errors": 0,
+   "built_at": "2026-11-29T20:55:42"
+  },
+  "42071013503": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013503.json.gz",
+    "42071013503.geom.json.gz",
+    "42071013503.p2.json.gz",
+    "42071013503.p3.json.gz"
+   ],
+   "lots": 962,
+   "errors": 0,
+   "built_at": "2026-11-29T20:55:48"
+  },
+  "42071013504": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013504.json.gz",
+    "42071013504.geom.json.gz",
+    "42071013504.p2.json.gz",
+    "42071013504.p3.json.gz",
+    "42071013504.p4.json.gz",
+    "42071013504.p5.json.gz"
+   ],
+   "lots": 1360,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:20"
+  },
+  "42071013505": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013505.json.gz",
+    "42071013505.geom.json.gz",
+    "42071013505.p2.json.gz",
+    "42071013505.p3.json.gz"
+   ],
+   "lots": 799,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:10"
+  },
+  "42071013601": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013601.json.gz"
+   ],
+   "lots": 5,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:10"
+  },
+  "42071013701": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013701.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:10"
+  },
+  "42071013901": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071013901.json.gz"
+   ],
+   "lots": 5,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:10"
+  },
+  "42071014101": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071014101.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:11"
+  },
+  "42071014700": {
+   "data_version": "lancaster_county-20261129-fab62bcb54",
+   "files": [
+    "42071014700.json.gz",
+    "42071014700.geom.json.gz"
+   ],
+   "lots": 1045,
+   "errors": 0,
+   "built_at": "2026-11-29T20:56:21"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_Northcentral_2019_B19",
+  "title": "USGS 3DEP 1 m DEM, project PA_Northcentral_2019_B19",
+  "flown_from": "2019-03-20",
+  "flown_to": "2019-11-23",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "71743d590c",
+  "tracts_done": 67,
+  "backup_before_terrain": "lots-lancaster_county-pre-terrain-lancaster_county-20261127-5b81f19980"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
+ }
+}
