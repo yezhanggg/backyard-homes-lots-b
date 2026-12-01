@@ -1,0 +1,1046 @@
+{
+ "place": "york_county",
+ "county_fips": "42133",
+ "crs_local": 2272,
+ "data_version": "york_county-20261129-3784b59a8e",
+ "schema_version": "1.0",
+ "built_at": "2026-11-29T21:50:46",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-29"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-29"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-29"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-28",
+  "pa_york_carroll": "2026-11-18",
+  "pa_york_dover": "2026-11-29",
+  "pa_york_east_manchester": "2026-11-17",
+  "pa_york_hanover": "2026-11-15",
+  "pa_york_lower_windsor": "2026-11-18",
+  "pa_york_newberry": "2026-11-15",
+  "pa_york_penn": "2026-11-14",
+  "pa_york_spring_garden": "2026-11-15",
+  "pa_york_springettsbury": "2026-11-13",
+  "pa_york_west_manchester": "2026-11-14",
+  "pa_york_york": "2026-11-11",
+  "pa_york_york_township": "2026-11-12",
+  "sb1346": "2026-11-28"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_york_carroll",
+   "municipality": "Carroll township",
+   "geoid": "4213311432",
+   "lots": 2184
+  },
+  {
+   "rule_file": "pa_york_dover",
+   "municipality": "Dover township",
+   "geoid": "4213319704",
+   "lots": 6721
+  },
+  {
+   "rule_file": "pa_york_east_manchester",
+   "municipality": "East Manchester township",
+   "geoid": "4213321464",
+   "lots": 2555
+  },
+  {
+   "rule_file": "pa_york_hanover",
+   "municipality": "Hanover borough",
+   "geoid": "4213332448",
+   "lots": 4799
+  },
+  {
+   "rule_file": "pa_york_lower_windsor",
+   "municipality": "Lower Windsor township",
+   "geoid": "4213345152",
+   "lots": 2057
+  },
+  {
+   "rule_file": "pa_york_newberry",
+   "municipality": "Newberry township",
+   "geoid": "4213353224",
+   "lots": 4568
+  },
+  {
+   "rule_file": "pa_york_spring_garden",
+   "municipality": "Spring Garden township",
+   "geoid": "4213373168",
+   "lots": 4155
+  },
+  {
+   "rule_file": "pa_york_springettsbury",
+   "municipality": "Springettsbury township",
+   "geoid": "4213372992",
+   "lots": 7267
+  },
+  {
+   "rule_file": "pa_york_west_manchester",
+   "municipality": "West Manchester township",
+   "geoid": "4213383432",
+   "lots": 5797
+  },
+  {
+   "rule_file": "pa_york_york",
+   "municipality": "York city",
+   "geoid": "4213387048",
+   "lots": 11586
+  },
+  {
+   "rule_file": "pa_york_york_township",
+   "municipality": "York township",
+   "geoid": "4213387056",
+   "lots": 7461
+  }
+ ],
+ "counts": {
+  "lots": 59150,
+  "tracts": 70,
+  "errors": 0,
+  "tracts_in_progress_log": 70,
+  "allowed_today": 33654,
+  "allowed_local_reform": 33654,
+  "allowed_state_reform": 59150,
+  "detached_fits_today": 9015,
+  "detached_fits_local_reform": 9015,
+  "detached_fits_state_reform": 37789
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 250205360,
+  "largest_detail_bytes": 1437074,
+  "largest_detail_file": "42133022921.json.gz",
+  "geometry_files_bytes": 33273926,
+  "largest_geometry_bytes": 1430725,
+  "largest_geometry_file": "42133021420.geom.json.gz",
+  "split_tracts": [
+   "42133000200",
+   "42133000300",
+   "42133000400",
+   "42133000500",
+   "42133000600",
+   "42133000700",
+   "42133000800",
+   "42133000900",
+   "42133001000",
+   "42133001100",
+   "42133001200",
+   "42133001300",
+   "42133001400",
+   "42133001500",
+   "42133010120",
+   "42133010130",
+   "42133010131",
+   "42133010132",
+   "42133010210",
+   "42133010220",
+   "42133010300",
+   "42133010400",
+   "42133010510",
+   "42133010520",
+   "42133020421",
+   "42133020422",
+   "42133020601",
+   "42133020602",
+   "42133020710",
+   "42133020721",
+   "42133020722",
+   "42133020910",
+   "42133020921",
+   "42133020922",
+   "42133021010",
+   "42133021020",
+   "42133021410",
+   "42133021420",
+   "42133021500",
+   "42133021600",
+   "42133022000",
+   "42133022100",
+   "42133022200",
+   "42133022300",
+   "42133022701",
+   "42133022702",
+   "42133022801",
+   "42133022802",
+   "42133022920",
+   "42133022921",
+   "42133022922",
+   "42133022923",
+   "42133023601",
+   "42133023602"
+  ]
+ },
+ "tracts": {
+  "42133000100": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000100.json.gz"
+   ],
+   "lots": 162,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:24"
+  },
+  "42133000200": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000200.json.gz",
+    "42133000200.geom.json.gz",
+    "42133000200.p2.json.gz"
+   ],
+   "lots": 682,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:29"
+  },
+  "42133000300": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000300.json.gz",
+    "42133000300.geom.json.gz",
+    "42133000300.p2.json.gz"
+   ],
+   "lots": 662,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:30"
+  },
+  "42133000400": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000400.json.gz",
+    "42133000400.geom.json.gz",
+    "42133000400.p2.json.gz"
+   ],
+   "lots": 715,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:33"
+  },
+  "42133000500": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000500.json.gz",
+    "42133000500.geom.json.gz",
+    "42133000500.p2.json.gz"
+   ],
+   "lots": 698,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:37"
+  },
+  "42133000600": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000600.json.gz",
+    "42133000600.geom.json.gz",
+    "42133000600.p2.json.gz"
+   ],
+   "lots": 880,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:38"
+  },
+  "42133000700": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000700.json.gz",
+    "42133000700.geom.json.gz",
+    "42133000700.p2.json.gz"
+   ],
+   "lots": 819,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:40"
+  },
+  "42133000800": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000800.json.gz",
+    "42133000800.geom.json.gz",
+    "42133000800.p2.json.gz"
+   ],
+   "lots": 741,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:47"
+  },
+  "42133000900": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133000900.json.gz",
+    "42133000900.geom.json.gz",
+    "42133000900.p2.json.gz"
+   ],
+   "lots": 805,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:47"
+  },
+  "42133001000": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001000.json.gz",
+    "42133001000.geom.json.gz"
+   ],
+   "lots": 463,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:44"
+  },
+  "42133001100": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001100.json.gz",
+    "42133001100.geom.json.gz",
+    "42133001100.p2.json.gz",
+    "42133001100.p3.json.gz"
+   ],
+   "lots": 1062,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:54"
+  },
+  "42133001200": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001200.json.gz",
+    "42133001200.geom.json.gz",
+    "42133001200.p2.json.gz"
+   ],
+   "lots": 655,
+   "errors": 0,
+   "built_at": "2026-11-29T21:41:53"
+  },
+  "42133001300": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001300.json.gz",
+    "42133001300.geom.json.gz",
+    "42133001300.p2.json.gz",
+    "42133001300.p3.json.gz"
+   ],
+   "lots": 897,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:00"
+  },
+  "42133001400": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001400.json.gz",
+    "42133001400.geom.json.gz",
+    "42133001400.p2.json.gz",
+    "42133001400.p3.json.gz"
+   ],
+   "lots": 1269,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:10"
+  },
+  "42133001500": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001500.json.gz",
+    "42133001500.geom.json.gz",
+    "42133001500.p2.json.gz"
+   ],
+   "lots": 822,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:06"
+  },
+  "42133001600": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133001600.json.gz"
+   ],
+   "lots": 263,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:02"
+  },
+  "42133010120": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010120.json.gz",
+    "42133010120.geom.json.gz",
+    "42133010120.p2.json.gz",
+    "42133010120.p3.json.gz",
+    "42133010120.p4.json.gz",
+    "42133010120.p5.json.gz"
+   ],
+   "lots": 1655,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:34"
+  },
+  "42133010130": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010130.json.gz",
+    "42133010130.geom.json.gz",
+    "42133010130.p2.json.gz",
+    "42133010130.p3.json.gz",
+    "42133010130.p4.json.gz"
+   ],
+   "lots": 1297,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:33"
+  },
+  "42133010131": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010131.json.gz",
+    "42133010131.geom.json.gz",
+    "42133010131.p2.json.gz",
+    "42133010131.p3.json.gz"
+   ],
+   "lots": 856,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:23"
+  },
+  "42133010132": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010132.json.gz",
+    "42133010132.geom.json.gz",
+    "42133010132.p2.json.gz"
+   ],
+   "lots": 647,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:40"
+  },
+  "42133010210": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010210.json.gz",
+    "42133010210.geom.json.gz",
+    "42133010210.p2.json.gz",
+    "42133010210.p3.json.gz",
+    "42133010210.p4.json.gz"
+   ],
+   "lots": 1154,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:42"
+  },
+  "42133010220": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010220.json.gz",
+    "42133010220.geom.json.gz",
+    "42133010220.p2.json.gz",
+    "42133010220.p3.json.gz",
+    "42133010220.p4.json.gz",
+    "42133010220.p5.json.gz"
+   ],
+   "lots": 1648,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:53"
+  },
+  "42133010300": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010300.json.gz",
+    "42133010300.geom.json.gz",
+    "42133010300.p2.json.gz"
+   ],
+   "lots": 632,
+   "errors": 0,
+   "built_at": "2026-11-29T21:42:48"
+  },
+  "42133010400": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010400.json.gz",
+    "42133010400.geom.json.gz",
+    "42133010400.p2.json.gz",
+    "42133010400.p3.json.gz",
+    "42133010400.p4.json.gz",
+    "42133010400.p5.json.gz"
+   ],
+   "lots": 1482,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:13"
+  },
+  "42133010510": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010510.json.gz",
+    "42133010510.geom.json.gz",
+    "42133010510.p2.json.gz",
+    "42133010510.p3.json.gz",
+    "42133010510.p4.json.gz"
+   ],
+   "lots": 1105,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:52"
+  },
+  "42133010520": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133010520.json.gz",
+    "42133010520.geom.json.gz",
+    "42133010520.p2.json.gz",
+    "42133010520.p3.json.gz"
+   ],
+   "lots": 905,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:20"
+  },
+  "42133020220": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020220.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:13"
+  },
+  "42133020222": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020222.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:13"
+  },
+  "42133020322": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020322.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:14"
+  },
+  "42133020410": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020410.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:14"
+  },
+  "42133020421": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020421.json.gz",
+    "42133020421.geom.json.gz",
+    "42133020421.p2.json.gz",
+    "42133020421.p3.json.gz"
+   ],
+   "lots": 625,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:29"
+  },
+  "42133020422": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020422.json.gz",
+    "42133020422.geom.json.gz",
+    "42133020422.p2.json.gz",
+    "42133020422.p3.json.gz",
+    "42133020422.p4.json.gz",
+    "42133020422.p5.json.gz",
+    "42133020422.p6.json.gz"
+   ],
+   "lots": 1557,
+   "errors": 0,
+   "built_at": "2026-11-29T21:44:24"
+  },
+  "42133020524": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020524.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:43:30"
+  },
+  "42133020601": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020601.json.gz",
+    "42133020601.geom.json.gz",
+    "42133020601.p2.json.gz",
+    "42133020601.p3.json.gz"
+   ],
+   "lots": 881,
+   "errors": 0,
+   "built_at": "2026-11-29T21:44:28"
+  },
+  "42133020602": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020602.json.gz",
+    "42133020602.geom.json.gz",
+    "42133020602.p2.json.gz",
+    "42133020602.p3.json.gz",
+    "42133020602.p4.json.gz"
+   ],
+   "lots": 1249,
+   "errors": 0,
+   "built_at": "2026-11-29T21:44:35"
+  },
+  "42133020710": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020710.json.gz",
+    "42133020710.geom.json.gz",
+    "42133020710.p2.json.gz",
+    "42133020710.p3.json.gz",
+    "42133020710.p4.json.gz"
+   ],
+   "lots": 1497,
+   "errors": 0,
+   "built_at": "2026-11-29T21:44:40"
+  },
+  "42133020721": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020721.json.gz",
+    "42133020721.geom.json.gz",
+    "42133020721.p2.json.gz",
+    "42133020721.p3.json.gz",
+    "42133020721.p4.json.gz",
+    "42133020721.p5.json.gz"
+   ],
+   "lots": 1670,
+   "errors": 0,
+   "built_at": "2026-11-29T21:44:47"
+  },
+  "42133020722": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020722.json.gz",
+    "42133020722.geom.json.gz",
+    "42133020722.p2.json.gz",
+    "42133020722.p3.json.gz",
+    "42133020722.p4.json.gz"
+   ],
+   "lots": 1423,
+   "errors": 0,
+   "built_at": "2026-11-29T21:44:55"
+  },
+  "42133020910": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020910.json.gz",
+    "42133020910.geom.json.gz",
+    "42133020910.p2.json.gz",
+    "42133020910.p3.json.gz",
+    "42133020910.p4.json.gz",
+    "42133020910.p5.json.gz"
+   ],
+   "lots": 1445,
+   "errors": 0,
+   "built_at": "2026-11-29T21:45:50"
+  },
+  "42133020921": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020921.json.gz",
+    "42133020921.geom.json.gz",
+    "42133020921.p2.json.gz",
+    "42133020921.p3.json.gz",
+    "42133020921.p4.json.gz",
+    "42133020921.p5.json.gz",
+    "42133020921.p6.json.gz",
+    "42133020921.p7.json.gz"
+   ],
+   "lots": 2356,
+   "errors": 0,
+   "built_at": "2026-11-29T21:46:09"
+  },
+  "42133020922": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133020922.json.gz",
+    "42133020922.geom.json.gz",
+    "42133020922.p2.json.gz",
+    "42133020922.p3.json.gz"
+   ],
+   "lots": 763,
+   "errors": 0,
+   "built_at": "2026-11-29T21:46:03"
+  },
+  "42133021010": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021010.json.gz",
+    "42133021010.geom.json.gz",
+    "42133021010.p2.json.gz",
+    "42133021010.p3.json.gz",
+    "42133021010.p4.json.gz",
+    "42133021010.p5.json.gz",
+    "42133021010.p6.json.gz"
+   ],
+   "lots": 1526,
+   "errors": 0,
+   "built_at": "2026-11-29T21:46:26"
+  },
+  "42133021020": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021020.json.gz",
+    "42133021020.geom.json.gz",
+    "42133021020.p2.json.gz",
+    "42133021020.p3.json.gz",
+    "42133021020.p4.json.gz"
+   ],
+   "lots": 1029,
+   "errors": 0,
+   "built_at": "2026-11-29T21:46:25"
+  },
+  "42133021300": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021300.json.gz"
+   ],
+   "lots": 16,
+   "errors": 0,
+   "built_at": "2026-11-29T21:46:10"
+  },
+  "42133021410": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021410.json.gz",
+    "42133021410.geom.json.gz",
+    "42133021410.p2.json.gz",
+    "42133021410.p3.json.gz",
+    "42133021410.p4.json.gz"
+   ],
+   "lots": 1116,
+   "errors": 0,
+   "built_at": "2026-11-29T21:46:29"
+  },
+  "42133021420": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021420.json.gz",
+    "42133021420.geom.json.gz",
+    "42133021420.p2.json.gz",
+    "42133021420.p3.json.gz",
+    "42133021420.p4.json.gz",
+    "42133021420.p5.json.gz",
+    "42133021420.p6.json.gz",
+    "42133021420.p7.json.gz",
+    "42133021420.p8.json.gz"
+   ],
+   "lots": 2424,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:50"
+  },
+  "42133021500": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021500.json.gz",
+    "42133021500.geom.json.gz",
+    "42133021500.p2.json.gz",
+    "42133021500.p3.json.gz",
+    "42133021500.p4.json.gz",
+    "42133021500.p5.json.gz"
+   ],
+   "lots": 1361,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:13"
+  },
+  "42133021600": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021600.json.gz",
+    "42133021600.geom.json.gz",
+    "42133021600.p2.json.gz",
+    "42133021600.p3.json.gz"
+   ],
+   "lots": 893,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:08"
+  },
+  "42133021901": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021901.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:09"
+  },
+  "42133021902": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133021902.json.gz"
+   ],
+   "lots": 3,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:09"
+  },
+  "42133022000": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022000.json.gz",
+    "42133022000.geom.json.gz",
+    "42133022000.p2.json.gz",
+    "42133022000.p3.json.gz",
+    "42133022000.p4.json.gz"
+   ],
+   "lots": 1189,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:48"
+  },
+  "42133022100": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022100.json.gz",
+    "42133022100.geom.json.gz",
+    "42133022100.p2.json.gz"
+   ],
+   "lots": 585,
+   "errors": 0,
+   "built_at": "2026-11-29T21:47:36"
+  },
+  "42133022200": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022200.json.gz",
+    "42133022200.geom.json.gz",
+    "42133022200.p2.json.gz",
+    "42133022200.p3.json.gz",
+    "42133022200.p4.json.gz",
+    "42133022200.p5.json.gz",
+    "42133022200.p6.json.gz"
+   ],
+   "lots": 1899,
+   "errors": 0,
+   "built_at": "2026-11-29T21:48:18"
+  },
+  "42133022300": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022300.json.gz",
+    "42133022300.geom.json.gz",
+    "42133022300.p2.json.gz",
+    "42133022300.p3.json.gz",
+    "42133022300.p4.json.gz"
+   ],
+   "lots": 1121,
+   "errors": 0,
+   "built_at": "2026-11-29T21:48:10"
+  },
+  "42133022701": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022701.json.gz",
+    "42133022701.geom.json.gz",
+    "42133022701.p2.json.gz",
+    "42133022701.p3.json.gz"
+   ],
+   "lots": 990,
+   "errors": 0,
+   "built_at": "2026-11-29T21:48:36"
+  },
+  "42133022702": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022702.json.gz",
+    "42133022702.geom.json.gz",
+    "42133022702.p2.json.gz"
+   ],
+   "lots": 618,
+   "errors": 0,
+   "built_at": "2026-11-29T21:48:39"
+  },
+  "42133022801": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022801.json.gz",
+    "42133022801.geom.json.gz",
+    "42133022801.p2.json.gz",
+    "42133022801.p3.json.gz",
+    "42133022801.p4.json.gz",
+    "42133022801.p5.json.gz"
+   ],
+   "lots": 1468,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:25"
+  },
+  "42133022802": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022802.json.gz",
+    "42133022802.geom.json.gz",
+    "42133022802.p2.json.gz"
+   ],
+   "lots": 655,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:03"
+  },
+  "42133022920": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022920.json.gz",
+    "42133022920.geom.json.gz",
+    "42133022920.p2.json.gz",
+    "42133022920.p3.json.gz",
+    "42133022920.p4.json.gz",
+    "42133022920.p5.json.gz"
+   ],
+   "lots": 1515,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:44"
+  },
+  "42133022921": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022921.json.gz",
+    "42133022921.geom.json.gz"
+   ],
+   "lots": 388,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:17"
+  },
+  "42133022922": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022922.json.gz",
+    "42133022922.geom.json.gz",
+    "42133022922.p2.json.gz",
+    "42133022922.p3.json.gz",
+    "42133022922.p4.json.gz"
+   ],
+   "lots": 1070,
+   "errors": 0,
+   "built_at": "2026-11-29T21:50:00"
+  },
+  "42133022923": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133022923.json.gz",
+    "42133022923.geom.json.gz",
+    "42133022923.p2.json.gz",
+    "42133022923.p3.json.gz"
+   ],
+   "lots": 764,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:53"
+  },
+  "42133023000": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023000.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:44"
+  },
+  "42133023100": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023100.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:44"
+  },
+  "42133023200": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023200.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:45"
+  },
+  "42133023301": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023301.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:45"
+  },
+  "42133023400": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023400.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:45"
+  },
+  "42133023500": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023500.json.gz"
+   ],
+   "lots": 5,
+   "errors": 0,
+   "built_at": "2026-11-29T21:49:46"
+  },
+  "42133023601": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023601.json.gz",
+    "42133023601.geom.json.gz",
+    "42133023601.p2.json.gz",
+    "42133023601.p3.json.gz",
+    "42133023601.p4.json.gz"
+   ],
+   "lots": 904,
+   "errors": 0,
+   "built_at": "2026-11-29T21:50:21"
+  },
+  "42133023602": {
+   "data_version": "york_county-20261129-3784b59a8e",
+   "files": [
+    "42133023602.json.gz",
+    "42133023602.geom.json.gz",
+    "42133023602.p2.json.gz",
+    "42133023602.p3.json.gz",
+    "42133023602.p4.json.gz",
+    "42133023602.p5.json.gz"
+   ],
+   "lots": 1150,
+   "errors": 0,
+   "built_at": "2026-11-29T21:50:42"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_17County_D24",
+  "title": "USGS 3DEP 1 m DEM, project PA_17County_D24",
+  "flown_from": "2024-04-14",
+  "flown_to": "2025-04-02",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "6c347fe7d2",
+  "tracts_done": 70,
+  "backup_before_terrain": "lots-york_county-pre-terrain-york_county-20261129-a8ef5d6ec0"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
+ }
+}
