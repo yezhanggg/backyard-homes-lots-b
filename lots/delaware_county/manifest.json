@@ -1,0 +1,1606 @@
+{
+ "place": "delaware_county",
+ "county_fips": "42045",
+ "crs_local": 2272,
+ "data_version": "delaware_county-20261129-3b5f8b922f",
+ "schema_version": "1.0",
+ "built_at": "2026-11-29T21:09:56",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-29"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-29"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-29"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-28",
+  "pa_delaware_aston": "2026-11-15",
+  "pa_delaware_bethel": "2026-11-26",
+  "pa_delaware_chester": "2026-11-12",
+  "pa_delaware_clifton_heights": "2026-11-18",
+  "pa_delaware_collingdale": "2026-11-17",
+  "pa_delaware_concord": "2026-11-14",
+  "pa_delaware_darby_township": "2026-11-16",
+  "pa_delaware_glenolden": "2026-11-18",
+  "pa_delaware_haverford": "2026-11-11",
+  "pa_delaware_lansdowne": "2026-11-29",
+  "pa_delaware_media": "2026-11-26",
+  "pa_delaware_nether_providence": "2026-11-15",
+  "pa_delaware_radnor": "2026-11-26",
+  "pa_delaware_ridley": "2026-11-12",
+  "pa_delaware_springfield": "2026-11-14",
+  "pa_delaware_swarthmore": "2026-11-13",
+  "pa_delaware_thornbury": "2026-11-18",
+  "pa_delaware_upper_chichester": "2026-11-14",
+  "pa_delaware_upper_darby": "2026-11-11",
+  "pa_delaware_yeadon": "2026-11-16",
+  "sb1346": "2026-11-28"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_delaware_aston",
+   "municipality": "Aston township",
+   "geoid": "4204503336",
+   "lots": 5330
+  },
+  {
+   "rule_file": "pa_delaware_bethel",
+   "municipality": "Bethel township",
+   "geoid": "4204506024",
+   "lots": 2790
+  },
+  {
+   "rule_file": "pa_delaware_chester",
+   "municipality": "Chester city",
+   "geoid": "4204513208",
+   "lots": 8256
+  },
+  {
+   "rule_file": "pa_delaware_clifton_heights",
+   "municipality": "Clifton Heights borough",
+   "geoid": "4204514264",
+   "lots": 1684
+  },
+  {
+   "rule_file": "pa_delaware_collingdale",
+   "municipality": "Collingdale borough",
+   "geoid": "4204515232",
+   "lots": 2372
+  },
+  {
+   "rule_file": "pa_delaware_concord",
+   "municipality": "Concord township",
+   "geoid": "4204515488",
+   "lots": 3949
+  },
+  {
+   "rule_file": "pa_delaware_darby_township",
+   "municipality": "Darby township",
+   "geoid": "4204518160",
+   "lots": 3332
+  },
+  {
+   "rule_file": "pa_delaware_glenolden",
+   "municipality": "Glenolden borough",
+   "geoid": "4204529720",
+   "lots": 1638
+  },
+  {
+   "rule_file": "pa_delaware_haverford",
+   "municipality": "Haverford township",
+   "geoid": "4204533144",
+   "lots": 15518
+  },
+  {
+   "rule_file": "pa_delaware_lansdowne",
+   "municipality": "Lansdowne borough",
+   "geoid": "4204541440",
+   "lots": 2910
+  },
+  {
+   "rule_file": "pa_delaware_media",
+   "municipality": "Media borough",
+   "geoid": "4204548480",
+   "lots": 1120
+  },
+  {
+   "rule_file": "pa_delaware_nether_providence",
+   "municipality": "Nether Providence township",
+   "geoid": "4204553104",
+   "lots": 4457
+  },
+  {
+   "rule_file": "pa_delaware_radnor",
+   "municipality": "Radnor township",
+   "geoid": "4204563264",
+   "lots": 6591
+  },
+  {
+   "rule_file": "pa_delaware_ridley",
+   "municipality": "Ridley township",
+   "geoid": "4204564800",
+   "lots": 9303
+  },
+  {
+   "rule_file": "pa_delaware_springfield",
+   "municipality": "Springfield township",
+   "geoid": "4204573032",
+   "lots": 8094
+  },
+  {
+   "rule_file": "pa_delaware_swarthmore",
+   "municipality": "Swarthmore borough",
+   "geoid": "4204575648",
+   "lots": 1288
+  },
+  {
+   "rule_file": "pa_delaware_thornbury",
+   "municipality": "Thornbury township",
+   "geoid": "4204576576",
+   "lots": 1676
+  },
+  {
+   "rule_file": "pa_delaware_upper_chichester",
+   "municipality": "Upper Chichester township",
+   "geoid": "4204578776",
+   "lots": 5043
+  },
+  {
+   "rule_file": "pa_delaware_upper_darby",
+   "municipality": "Upper Darby township",
+   "geoid": "4204579000",
+   "lots": 19203
+  },
+  {
+   "rule_file": "pa_delaware_yeadon",
+   "municipality": "Yeadon borough",
+   "geoid": "4204586968",
+   "lots": 3094
+  }
+ ],
+ "counts": {
+  "lots": 107648,
+  "tracts": 108,
+  "errors": 0,
+  "tracts_in_progress_log": 108,
+  "allowed_today": 28176,
+  "allowed_local_reform": 28176,
+  "allowed_state_reform": 107648,
+  "detached_fits_today": 4674,
+  "detached_fits_local_reform": 4674,
+  "detached_fits_state_reform": 68330
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 385166986,
+  "largest_detail_bytes": 1460260,
+  "largest_detail_file": "42045404003.json.gz",
+  "geometry_files_bytes": 40488672,
+  "largest_geometry_bytes": 1218864,
+  "largest_geometry_file": "42045409701.geom.json.gz",
+  "split_tracts": [
+   "42045400301",
+   "42045400302",
+   "42045400500",
+   "42045400600",
+   "42045400700",
+   "42045400802",
+   "42045400900",
+   "42045401000",
+   "42045401101",
+   "42045401103",
+   "42045401104",
+   "42045401200",
+   "42045401302",
+   "42045401401",
+   "42045401402",
+   "42045401502",
+   "42045401503",
+   "42045401600",
+   "42045401800",
+   "42045401900",
+   "42045402000",
+   "42045402100",
+   "42045402200",
+   "42045402300",
+   "42045402900",
+   "42045403001",
+   "42045403002",
+   "42045403101",
+   "42045403103",
+   "42045403104",
+   "42045403300",
+   "42045403501",
+   "42045403502",
+   "42045404004",
+   "42045404101",
+   "42045404102",
+   "42045404103",
+   "42045404400",
+   "42045404500",
+   "42045404600",
+   "42045404700",
+   "42045404800",
+   "42045404900",
+   "42045405000",
+   "42045405100",
+   "42045405200",
+   "42045405300",
+   "42045405400",
+   "42045406801",
+   "42045406802",
+   "42045406804",
+   "42045406805",
+   "42045406902",
+   "42045406903",
+   "42045406904",
+   "42045407401",
+   "42045407404",
+   "42045407501",
+   "42045407502",
+   "42045407600",
+   "42045407801",
+   "42045407802",
+   "42045407803",
+   "42045407804",
+   "42045407805",
+   "42045407806",
+   "42045408300",
+   "42045408400",
+   "42045408500",
+   "42045408600",
+   "42045408700",
+   "42045408800",
+   "42045408900",
+   "42045409000",
+   "42045409100",
+   "42045409200",
+   "42045409300",
+   "42045409400",
+   "42045409500",
+   "42045409601",
+   "42045409602",
+   "42045409701",
+   "42045409803",
+   "42045409804",
+   "42045410101",
+   "42045410102",
+   "42045410303",
+   "42045410304",
+   "42045410305",
+   "42045410306",
+   "42045410401",
+   "42045410402",
+   "42045410403",
+   "42045410500",
+   "42045410601",
+   "42045410602",
+   "42045410700",
+   "42045410800"
+  ]
+ },
+ "tracts": {
+  "42045400301": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400301.json.gz",
+    "42045400301.geom.json.gz",
+    "42045400301.p2.json.gz"
+   ],
+   "lots": 712,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:20"
+  },
+  "42045400302": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400302.json.gz",
+    "42045400302.geom.json.gz",
+    "42045400302.p2.json.gz",
+    "42045400302.p3.json.gz"
+   ],
+   "lots": 874,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:20"
+  },
+  "42045400401": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400401.json.gz"
+   ],
+   "lots": 191,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:20"
+  },
+  "42045400402": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400402.json.gz"
+   ],
+   "lots": 270,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:20"
+  },
+  "42045400500": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400500.json.gz",
+    "42045400500.geom.json.gz",
+    "42045400500.p2.json.gz",
+    "42045400500.p3.json.gz"
+   ],
+   "lots": 1247,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:20"
+  },
+  "42045400600": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400600.json.gz",
+    "42045400600.geom.json.gz",
+    "42045400600.p2.json.gz",
+    "42045400600.p3.json.gz"
+   ],
+   "lots": 1489,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:31"
+  },
+  "42045400700": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400700.json.gz",
+    "42045400700.geom.json.gz",
+    "42045400700.p2.json.gz"
+   ],
+   "lots": 1344,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:28"
+  },
+  "42045400801": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400801.json.gz"
+   ],
+   "lots": 134,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:20"
+  },
+  "42045400802": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400802.json.gz",
+    "42045400802.geom.json.gz",
+    "42045400802.p2.json.gz"
+   ],
+   "lots": 1006,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:38"
+  },
+  "42045400900": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045400900.json.gz",
+    "42045400900.geom.json.gz"
+   ],
+   "lots": 564,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:35"
+  },
+  "42045401000": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401000.json.gz",
+    "42045401000.geom.json.gz"
+   ],
+   "lots": 535,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:39"
+  },
+  "42045401101": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401101.json.gz",
+    "42045401101.geom.json.gz",
+    "42045401101.p2.json.gz",
+    "42045401101.p3.json.gz"
+   ],
+   "lots": 1020,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:47"
+  },
+  "42045401103": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401103.json.gz",
+    "42045401103.geom.json.gz"
+   ],
+   "lots": 969,
+   "errors": 0,
+   "built_at": "2026-11-29T20:58:51"
+  },
+  "42045401104": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401104.json.gz",
+    "42045401104.geom.json.gz",
+    "42045401104.p2.json.gz"
+   ],
+   "lots": 1525,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:02"
+  },
+  "42045401200": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401200.json.gz",
+    "42045401200.geom.json.gz",
+    "42045401200.p2.json.gz"
+   ],
+   "lots": 1149,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:15"
+  },
+  "42045401302": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401302.json.gz",
+    "42045401302.geom.json.gz"
+   ],
+   "lots": 919,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:03"
+  },
+  "42045401303": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401303.json.gz"
+   ],
+   "lots": 20,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:03"
+  },
+  "42045401401": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401401.json.gz",
+    "42045401401.geom.json.gz"
+   ],
+   "lots": 676,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:14"
+  },
+  "42045401402": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401402.json.gz",
+    "42045401402.geom.json.gz",
+    "42045401402.p2.json.gz"
+   ],
+   "lots": 1096,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:22"
+  },
+  "42045401502": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401502.json.gz",
+    "42045401502.geom.json.gz"
+   ],
+   "lots": 901,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:36"
+  },
+  "42045401503": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401503.json.gz",
+    "42045401503.geom.json.gz",
+    "42045401503.p2.json.gz",
+    "42045401503.p3.json.gz"
+   ],
+   "lots": 1187,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:39"
+  },
+  "42045401600": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401600.json.gz",
+    "42045401600.geom.json.gz"
+   ],
+   "lots": 507,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:35"
+  },
+  "42045401800": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401800.json.gz",
+    "42045401800.geom.json.gz",
+    "42045401800.p2.json.gz",
+    "42045401800.p3.json.gz",
+    "42045401800.p4.json.gz"
+   ],
+   "lots": 1051,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:51"
+  },
+  "42045401900": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045401900.json.gz",
+    "42045401900.geom.json.gz",
+    "42045401900.p2.json.gz",
+    "42045401900.p3.json.gz",
+    "42045401900.p4.json.gz",
+    "42045401900.p5.json.gz"
+   ],
+   "lots": 1377,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:06"
+  },
+  "42045402000": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045402000.json.gz",
+    "42045402000.geom.json.gz",
+    "42045402000.p2.json.gz"
+   ],
+   "lots": 482,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:49"
+  },
+  "42045402100": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045402100.json.gz",
+    "42045402100.geom.json.gz",
+    "42045402100.p2.json.gz",
+    "42045402100.p3.json.gz",
+    "42045402100.p4.json.gz",
+    "42045402100.p5.json.gz",
+    "42045402100.p6.json.gz"
+   ],
+   "lots": 1947,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:19"
+  },
+  "42045402200": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045402200.json.gz",
+    "42045402200.geom.json.gz",
+    "42045402200.p2.json.gz"
+   ],
+   "lots": 604,
+   "errors": 0,
+   "built_at": "2026-11-29T20:59:59"
+  },
+  "42045402300": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045402300.json.gz",
+    "42045402300.geom.json.gz",
+    "42045402300.p2.json.gz"
+   ],
+   "lots": 543,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:08"
+  },
+  "42045402900": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045402900.json.gz",
+    "42045402900.geom.json.gz",
+    "42045402900.p2.json.gz",
+    "42045402900.p3.json.gz",
+    "42045402900.p4.json.gz"
+   ],
+   "lots": 1190,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:20"
+  },
+  "42045403001": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403001.json.gz",
+    "42045403001.geom.json.gz",
+    "42045403001.p2.json.gz",
+    "42045403001.p3.json.gz",
+    "42045403001.p4.json.gz"
+   ],
+   "lots": 1185,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:30"
+  },
+  "42045403002": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403002.json.gz",
+    "42045403002.geom.json.gz",
+    "42045403002.p2.json.gz",
+    "42045403002.p3.json.gz",
+    "42045403002.p4.json.gz"
+   ],
+   "lots": 959,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:30"
+  },
+  "42045403101": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403101.json.gz",
+    "42045403101.geom.json.gz",
+    "42045403101.p2.json.gz",
+    "42045403101.p3.json.gz",
+    "42045403101.p4.json.gz"
+   ],
+   "lots": 946,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:30"
+  },
+  "42045403103": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403103.json.gz",
+    "42045403103.geom.json.gz",
+    "42045403103.p2.json.gz",
+    "42045403103.p3.json.gz"
+   ],
+   "lots": 855,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:42"
+  },
+  "42045403104": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403104.json.gz",
+    "42045403104.geom.json.gz",
+    "42045403104.p2.json.gz"
+   ],
+   "lots": 571,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:36"
+  },
+  "42045403300": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403300.json.gz",
+    "42045403300.geom.json.gz",
+    "42045403300.p2.json.gz",
+    "42045403300.p3.json.gz",
+    "42045403300.p4.json.gz",
+    "42045403300.p5.json.gz",
+    "42045403300.p6.json.gz",
+    "42045403300.p7.json.gz"
+   ],
+   "lots": 1684,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:53"
+  },
+  "42045403501": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403501.json.gz",
+    "42045403501.geom.json.gz",
+    "42045403501.p2.json.gz",
+    "42045403501.p3.json.gz",
+    "42045403501.p4.json.gz"
+   ],
+   "lots": 971,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:56"
+  },
+  "42045403502": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045403502.json.gz",
+    "42045403502.geom.json.gz",
+    "42045403502.p2.json.gz",
+    "42045403502.p3.json.gz"
+   ],
+   "lots": 667,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:53"
+  },
+  "42045404003": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404003.json.gz"
+   ],
+   "lots": 326,
+   "errors": 0,
+   "built_at": "2026-11-29T21:00:59"
+  },
+  "42045404004": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404004.json.gz",
+    "42045404004.geom.json.gz",
+    "42045404004.p2.json.gz",
+    "42045404004.p3.json.gz",
+    "42045404004.p4.json.gz",
+    "42045404004.p5.json.gz",
+    "42045404004.p6.json.gz",
+    "42045404004.p7.json.gz"
+   ],
+   "lots": 2228,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:26"
+  },
+  "42045404101": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404101.json.gz",
+    "42045404101.geom.json.gz",
+    "42045404101.p2.json.gz",
+    "42045404101.p3.json.gz",
+    "42045404101.p4.json.gz",
+    "42045404101.p5.json.gz",
+    "42045404101.p6.json.gz"
+   ],
+   "lots": 1847,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:30"
+  },
+  "42045404102": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404102.json.gz",
+    "42045404102.geom.json.gz",
+    "42045404102.p2.json.gz",
+    "42045404102.p3.json.gz",
+    "42045404102.p4.json.gz",
+    "42045404102.p5.json.gz"
+   ],
+   "lots": 1465,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:21"
+  },
+  "42045404103": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404103.json.gz",
+    "42045404103.geom.json.gz",
+    "42045404103.p2.json.gz",
+    "42045404103.p3.json.gz"
+   ],
+   "lots": 948,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:38"
+  },
+  "42045404400": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404400.json.gz",
+    "42045404400.geom.json.gz",
+    "42045404400.p2.json.gz"
+   ],
+   "lots": 375,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:39"
+  },
+  "42045404500": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404500.json.gz",
+    "42045404500.geom.json.gz",
+    "42045404500.p2.json.gz",
+    "42045404500.p3.json.gz"
+   ],
+   "lots": 831,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:43"
+  },
+  "42045404600": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404600.json.gz",
+    "42045404600.geom.json.gz",
+    "42045404600.p2.json.gz"
+   ],
+   "lots": 561,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:51"
+  },
+  "42045404700": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404700.json.gz",
+    "42045404700.geom.json.gz",
+    "42045404700.p2.json.gz"
+   ],
+   "lots": 546,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:54"
+  },
+  "42045404800": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404800.json.gz",
+    "42045404800.geom.json.gz",
+    "42045404800.p2.json.gz",
+    "42045404800.p3.json.gz"
+   ],
+   "lots": 790,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:52"
+  },
+  "42045404900": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045404900.json.gz",
+    "42045404900.geom.json.gz",
+    "42045404900.p2.json.gz"
+   ],
+   "lots": 401,
+   "errors": 0,
+   "built_at": "2026-11-29T21:01:55"
+  },
+  "42045405000": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045405000.json.gz",
+    "42045405000.geom.json.gz",
+    "42045405000.p2.json.gz"
+   ],
+   "lots": 561,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:01"
+  },
+  "42045405100": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045405100.json.gz",
+    "42045405100.geom.json.gz",
+    "42045405100.p2.json.gz",
+    "42045405100.p3.json.gz"
+   ],
+   "lots": 653,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:01"
+  },
+  "42045405200": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045405200.json.gz",
+    "42045405200.geom.json.gz",
+    "42045405200.p2.json.gz"
+   ],
+   "lots": 603,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:03"
+  },
+  "42045405300": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045405300.json.gz",
+    "42045405300.geom.json.gz",
+    "42045405300.p2.json.gz",
+    "42045405300.p3.json.gz",
+    "42045405300.p4.json.gz"
+   ],
+   "lots": 964,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:15"
+  },
+  "42045405400": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045405400.json.gz",
+    "42045405400.geom.json.gz",
+    "42045405400.p2.json.gz",
+    "42045405400.p3.json.gz"
+   ],
+   "lots": 706,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:12"
+  },
+  "42045406801": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406801.json.gz",
+    "42045406801.geom.json.gz",
+    "42045406801.p2.json.gz",
+    "42045406801.p3.json.gz",
+    "42045406801.p4.json.gz",
+    "42045406801.p5.json.gz"
+   ],
+   "lots": 1345,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:30"
+  },
+  "42045406802": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406802.json.gz",
+    "42045406802.geom.json.gz",
+    "42045406802.p2.json.gz",
+    "42045406802.p3.json.gz",
+    "42045406802.p4.json.gz",
+    "42045406802.p5.json.gz"
+   ],
+   "lots": 1520,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:36"
+  },
+  "42045406804": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406804.json.gz",
+    "42045406804.geom.json.gz",
+    "42045406804.p2.json.gz",
+    "42045406804.p3.json.gz",
+    "42045406804.p4.json.gz"
+   ],
+   "lots": 1228,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:50"
+  },
+  "42045406805": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406805.json.gz",
+    "42045406805.geom.json.gz",
+    "42045406805.p2.json.gz",
+    "42045406805.p3.json.gz"
+   ],
+   "lots": 948,
+   "errors": 0,
+   "built_at": "2026-11-29T21:02:58"
+  },
+  "42045406902": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406902.json.gz",
+    "42045406902.geom.json.gz",
+    "42045406902.p2.json.gz",
+    "42045406902.p3.json.gz",
+    "42045406902.p4.json.gz",
+    "42045406902.p5.json.gz",
+    "42045406902.p6.json.gz",
+    "42045406902.p7.json.gz"
+   ],
+   "lots": 2175,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:15"
+  },
+  "42045406903": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406903.json.gz",
+    "42045406903.geom.json.gz",
+    "42045406903.p2.json.gz",
+    "42045406903.p3.json.gz",
+    "42045406903.p4.json.gz",
+    "42045406903.p5.json.gz"
+   ],
+   "lots": 1658,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:26"
+  },
+  "42045406904": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045406904.json.gz",
+    "42045406904.geom.json.gz",
+    "42045406904.p2.json.gz",
+    "42045406904.p3.json.gz",
+    "42045406904.p4.json.gz",
+    "42045406904.p5.json.gz"
+   ],
+   "lots": 1498,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:30"
+  },
+  "42045407000": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407000.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:15"
+  },
+  "42045407401": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407401.json.gz",
+    "42045407401.geom.json.gz",
+    "42045407401.p2.json.gz",
+    "42045407401.p3.json.gz",
+    "42045407401.p4.json.gz"
+   ],
+   "lots": 1248,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:48"
+  },
+  "42045407404": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407404.json.gz",
+    "42045407404.geom.json.gz",
+    "42045407404.p2.json.gz",
+    "42045407404.p3.json.gz"
+   ],
+   "lots": 888,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:45"
+  },
+  "42045407501": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407501.json.gz",
+    "42045407501.geom.json.gz",
+    "42045407501.p2.json.gz"
+   ],
+   "lots": 649,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:44"
+  },
+  "42045407502": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407502.json.gz",
+    "42045407502.geom.json.gz",
+    "42045407502.p2.json.gz"
+   ],
+   "lots": 471,
+   "errors": 0,
+   "built_at": "2026-11-29T21:03:53"
+  },
+  "42045407600": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407600.json.gz",
+    "42045407600.geom.json.gz",
+    "42045407600.p2.json.gz",
+    "42045407600.p3.json.gz",
+    "42045407600.p4.json.gz"
+   ],
+   "lots": 1331,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:07"
+  },
+  "42045407801": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407801.json.gz",
+    "42045407801.geom.json.gz",
+    "42045407801.p2.json.gz",
+    "42045407801.p3.json.gz",
+    "42045407801.p4.json.gz"
+   ],
+   "lots": 1462,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:24"
+  },
+  "42045407802": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407802.json.gz",
+    "42045407802.geom.json.gz",
+    "42045407802.p2.json.gz",
+    "42045407802.p3.json.gz",
+    "42045407802.p4.json.gz",
+    "42045407802.p5.json.gz",
+    "42045407802.p6.json.gz"
+   ],
+   "lots": 2133,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:44"
+  },
+  "42045407803": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407803.json.gz",
+    "42045407803.geom.json.gz",
+    "42045407803.p2.json.gz",
+    "42045407803.p3.json.gz",
+    "42045407803.p4.json.gz",
+    "42045407803.p5.json.gz"
+   ],
+   "lots": 1784,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:33"
+  },
+  "42045407804": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407804.json.gz",
+    "42045407804.geom.json.gz",
+    "42045407804.p2.json.gz",
+    "42045407804.p3.json.gz",
+    "42045407804.p4.json.gz",
+    "42045407804.p5.json.gz"
+   ],
+   "lots": 1543,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:49"
+  },
+  "42045407805": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407805.json.gz",
+    "42045407805.geom.json.gz",
+    "42045407805.p2.json.gz"
+   ],
+   "lots": 535,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:47"
+  },
+  "42045407806": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045407806.json.gz",
+    "42045407806.geom.json.gz",
+    "42045407806.p2.json.gz"
+   ],
+   "lots": 593,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:55"
+  },
+  "42045408002": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408002.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T21:04:47"
+  },
+  "42045408300": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408300.json.gz",
+    "42045408300.geom.json.gz"
+   ],
+   "lots": 1156,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:05"
+  },
+  "42045408400": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408400.json.gz",
+    "42045408400.geom.json.gz"
+   ],
+   "lots": 480,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:04"
+  },
+  "42045408500": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408500.json.gz",
+    "42045408500.geom.json.gz"
+   ],
+   "lots": 1331,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:19"
+  },
+  "42045408600": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408600.json.gz",
+    "42045408600.geom.json.gz"
+   ],
+   "lots": 1198,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:21"
+  },
+  "42045408700": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408700.json.gz",
+    "42045408700.geom.json.gz"
+   ],
+   "lots": 1547,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:24"
+  },
+  "42045408800": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408800.json.gz",
+    "42045408800.geom.json.gz"
+   ],
+   "lots": 1710,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:38"
+  },
+  "42045408900": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045408900.json.gz",
+    "42045408900.geom.json.gz"
+   ],
+   "lots": 1049,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:40"
+  },
+  "42045409000": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409000.json.gz",
+    "42045409000.geom.json.gz"
+   ],
+   "lots": 1196,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:40"
+  },
+  "42045409100": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409100.json.gz",
+    "42045409100.geom.json.gz"
+   ],
+   "lots": 1336,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:49"
+  },
+  "42045409200": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409200.json.gz",
+    "42045409200.geom.json.gz"
+   ],
+   "lots": 1400,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:58"
+  },
+  "42045409300": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409300.json.gz",
+    "42045409300.geom.json.gz"
+   ],
+   "lots": 763,
+   "errors": 0,
+   "built_at": "2026-11-29T21:05:49"
+  },
+  "42045409400": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409400.json.gz",
+    "42045409400.geom.json.gz"
+   ],
+   "lots": 919,
+   "errors": 0,
+   "built_at": "2026-11-29T21:06:07"
+  },
+  "42045409500": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409500.json.gz",
+    "42045409500.geom.json.gz"
+   ],
+   "lots": 1434,
+   "errors": 0,
+   "built_at": "2026-11-29T21:06:17"
+  },
+  "42045409601": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409601.json.gz",
+    "42045409601.geom.json.gz",
+    "42045409601.p2.json.gz",
+    "42045409601.p3.json.gz",
+    "42045409601.p4.json.gz"
+   ],
+   "lots": 1197,
+   "errors": 0,
+   "built_at": "2026-11-29T21:06:35"
+  },
+  "42045409602": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409602.json.gz",
+    "42045409602.geom.json.gz",
+    "42045409602.p2.json.gz"
+   ],
+   "lots": 535,
+   "errors": 0,
+   "built_at": "2026-11-29T21:06:15"
+  },
+  "42045409701": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409701.json.gz",
+    "42045409701.geom.json.gz",
+    "42045409701.p2.json.gz",
+    "42045409701.p3.json.gz",
+    "42045409701.p4.json.gz",
+    "42045409701.p5.json.gz",
+    "42045409701.p6.json.gz"
+   ],
+   "lots": 1921,
+   "errors": 0,
+   "built_at": "2026-11-29T21:07:32"
+  },
+  "42045409803": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409803.json.gz",
+    "42045409803.geom.json.gz",
+    "42045409803.p2.json.gz",
+    "42045409803.p3.json.gz",
+    "42045409803.p4.json.gz",
+    "42045409803.p5.json.gz",
+    "42045409803.p6.json.gz"
+   ],
+   "lots": 1896,
+   "errors": 0,
+   "built_at": "2026-11-29T21:07:06"
+  },
+  "42045409804": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409804.json.gz",
+    "42045409804.geom.json.gz",
+    "42045409804.p2.json.gz",
+    "42045409804.p3.json.gz"
+   ],
+   "lots": 876,
+   "errors": 0,
+   "built_at": "2026-11-29T21:07:10"
+  },
+  "42045409904": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045409904.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T21:07:06"
+  },
+  "42045410101": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410101.json.gz",
+    "42045410101.geom.json.gz",
+    "42045410101.p2.json.gz",
+    "42045410101.p3.json.gz",
+    "42045410101.p4.json.gz"
+   ],
+   "lots": 846,
+   "errors": 0,
+   "built_at": "2026-11-29T21:07:38"
+  },
+  "42045410102": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410102.json.gz",
+    "42045410102.geom.json.gz",
+    "42045410102.p2.json.gz",
+    "42045410102.p3.json.gz",
+    "42045410102.p4.json.gz"
+   ],
+   "lots": 830,
+   "errors": 0,
+   "built_at": "2026-11-29T21:07:44"
+  },
+  "42045410303": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410303.json.gz",
+    "42045410303.geom.json.gz",
+    "42045410303.p2.json.gz",
+    "42045410303.p3.json.gz",
+    "42045410303.p4.json.gz",
+    "42045410303.p5.json.gz"
+   ],
+   "lots": 1317,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:23"
+  },
+  "42045410304": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410304.json.gz",
+    "42045410304.geom.json.gz",
+    "42045410304.p2.json.gz",
+    "42045410304.p3.json.gz",
+    "42045410304.p4.json.gz"
+   ],
+   "lots": 1187,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:16"
+  },
+  "42045410305": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410305.json.gz",
+    "42045410305.geom.json.gz",
+    "42045410305.p2.json.gz",
+    "42045410305.p3.json.gz"
+   ],
+   "lots": 828,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:04"
+  },
+  "42045410306": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410306.json.gz",
+    "42045410306.geom.json.gz",
+    "42045410306.p2.json.gz",
+    "42045410306.p3.json.gz"
+   ],
+   "lots": 615,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:30"
+  },
+  "42045410401": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410401.json.gz",
+    "42045410401.geom.json.gz",
+    "42045410401.p2.json.gz",
+    "42045410401.p3.json.gz",
+    "42045410401.p4.json.gz"
+   ],
+   "lots": 853,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:53"
+  },
+  "42045410402": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410402.json.gz",
+    "42045410402.geom.json.gz",
+    "42045410402.p2.json.gz",
+    "42045410402.p3.json.gz",
+    "42045410402.p4.json.gz",
+    "42045410402.p5.json.gz"
+   ],
+   "lots": 976,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:54"
+  },
+  "42045410403": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410403.json.gz",
+    "42045410403.geom.json.gz",
+    "42045410403.p2.json.gz",
+    "42045410403.p3.json.gz",
+    "42045410403.p4.json.gz",
+    "42045410403.p5.json.gz"
+   ],
+   "lots": 962,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:54"
+  },
+  "42045410500": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410500.json.gz",
+    "42045410500.geom.json.gz"
+   ],
+   "lots": 861,
+   "errors": 0,
+   "built_at": "2026-11-29T21:08:59"
+  },
+  "42045410601": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410601.json.gz",
+    "42045410601.geom.json.gz",
+    "42045410601.p2.json.gz",
+    "42045410601.p3.json.gz"
+   ],
+   "lots": 1064,
+   "errors": 0,
+   "built_at": "2026-11-29T21:09:09"
+  },
+  "42045410602": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410602.json.gz",
+    "42045410602.geom.json.gz",
+    "42045410602.p2.json.gz",
+    "42045410602.p3.json.gz",
+    "42045410602.p4.json.gz"
+   ],
+   "lots": 1428,
+   "errors": 0,
+   "built_at": "2026-11-29T21:09:18"
+  },
+  "42045410700": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410700.json.gz",
+    "42045410700.geom.json.gz",
+    "42045410700.p2.json.gz",
+    "42045410700.p3.json.gz",
+    "42045410700.p4.json.gz",
+    "42045410700.p5.json.gz"
+   ],
+   "lots": 1265,
+   "errors": 0,
+   "built_at": "2026-11-29T21:09:21"
+  },
+  "42045410800": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045410800.json.gz",
+    "42045410800.geom.json.gz",
+    "42045410800.p2.json.gz",
+    "42045410800.p3.json.gz",
+    "42045410800.p4.json.gz",
+    "42045410800.p5.json.gz",
+    "42045410800.p6.json.gz",
+    "42045410800.p7.json.gz"
+   ],
+   "lots": 2321,
+   "errors": 0,
+   "built_at": "2026-11-29T21:09:49"
+  },
+  "42045980100": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045980100.json.gz"
+   ],
+   "lots": 165,
+   "errors": 0,
+   "built_at": "2026-11-29T21:09:20"
+  },
+  "42045980300": {
+   "data_version": "delaware_county-20261129-3b5f8b922f",
+   "files": [
+    "42045980300.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T21:09:21"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_17County_D24",
+  "title": "USGS 3DEP 1 m DEM, project PA_17County_D24",
+  "flown_from": "2024-04-14",
+  "flown_to": "2025-04-02",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "3f40b6d6ce",
+  "tracts_done": 108,
+  "backup_before_terrain": "lots-delaware_county-pre-terrain-delaware_county-20261129-1cfd034963"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
+ }
+}
